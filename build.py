@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import argparse
+import html
 import json
 import os
 import re
@@ -118,9 +119,9 @@ REQ_SUFFIX_RX = re.compile(
 
 REPOSTER_COMPANY_RX = re.compile(
     r"^(jobgether|toward|usasurveyjob|jobs for humanity|huzzle|weekday( ai)?|mindrift|outlier|dataannotation|"
-    r"ashby jobs|omegahires|right search|hudson manpower|apprenticely|clera)$|"
+    r"ashby jobs|omegahires|right search|hudson manpower|apprenticely|clera|adidev technologies( inc)?)$|"
     r"recruit|staffing|manpower|headhunt|talent (solutions|partners|acquisition)|placement|hires$|\bjobs$|"
-    r"\bcareers$|^jobs? ", re.I)
+    r"\bcareers$|^jobs? |^corp-|corporate office$", re.I)
 REPOSTER_URL_RX = re.compile(
     r"(lever\.co/(jobgether|usasurveyjob)|smartrecruiters\.com/jobsforhumanity|jobgether\.com|"
     r"jobsforhumanity\.com)", re.I)
@@ -278,8 +279,8 @@ def published_pay(job: dict) -> dict | None:
 
 
 def reject_reason(job: dict, today: date) -> str | None:
-    title = re.sub(r"\s+", " ", str(job.get("title") or "")).strip()
-    company = str(job.get("company") or "").strip()
+    title = re.sub(r"\s+", " ", html.unescape(str(job.get("title") or ""))).strip()
+    company = html.unescape(str(job.get("company") or "")).strip()
     if job.get("is_open") is False:
         return "closed"
     if not job.get("id") or not title or not company:
