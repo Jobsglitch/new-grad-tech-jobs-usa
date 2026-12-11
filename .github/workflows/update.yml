@@ -1,0 +1,36 @@
+name: Update the list
+
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-list
+  cancel-in-progress: false
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild README.md and INTERNSHIPS.md
+        run: python3 build.py
+        env:
+          JOBSGLITCH_API_KEY: ${{ secrets.JOBSGLITCH_API_KEY }}
+          LIST_SLUG: ${{ vars.LIST_SLUG || github.event.repository.name }}
+      - name: Commit when the list changed
+        run: |
+          git add -A README.md INTERNSHIPS.md 2>/dev/null || git add -A README.md
+          if git diff --cached --quiet; then
+            echo "No change."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Update list $(date -u '+%Y-%m-%d %H:%M') UTC"
+          git push
