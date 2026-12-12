@@ -2,11 +2,16 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**100 roles at 56 companies.** 36% show the pay the employer published. Last changed 12 Dec 2026, 05:56 UTC.
+**100 roles at 58 companies.** 35% show the pay the employer published. Last changed 12 Dec 2026, 22:23 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Eeho | Intern Conversion - Application Software Engineer | United States | $61k–$132k | today | [View](https://jobsglitch.com/jobs/6b1d068b94d0fca45a883351?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Eeho | Intern Conversion - Platform Software Engineer | United States | $70k–$148k | today | [View](https://jobsglitch.com/jobs/6b1d068b94d0fca45a883350?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Rescale | Intern - Software Engineer, Agent Platform | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b1c675b94d0fca45a57457c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Research Institute | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b1c5ddd94d0fca45a543921?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Planet | Intern, Software Engineer - Enterprise AI | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b1b57dc94d0fca45afd397c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Hologic | Co-op, Software Engineer | Marlborough, MA |  | 1d | [View](https://jobsglitch.com/jobs/6b1b8c3994d0fca45a0e05b2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | IBM | Data Science and AI Intern - Austin 2027 | Austin |  | 1d | [View](https://jobsglitch.com/jobs/6b1c4c3d94d0fca45a4e9abe?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA | $92k–$131k | 2d | [View](https://jobsglitch.com/jobs/6b1b36af94d0fca45af38e1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD) | San Jose, California | $125k | 2d | [View](https://jobsglitch.com/jobs/6b1ba34794d0fca45a15151e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -86,13 +91,10 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Southern Mississippi Trading, LLC. | AI &amp; Business Analytics Intern | Waynesboro, MS |  | 25d | [View](https://jobsglitch.com/jobs/6afbda3160e7e1f8763e205c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Elucid | Software Engineering Intern: Spring 2027 | Boston, MA | $73k–$83k | 26d | [View](https://jobsglitch.com/jobs/6afae3c04a5901cba78c5a3d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Elucid | Machine Learning PhD Intern: Spring 2027 | Boston, MA | $125k–$135k | 26d | [View](https://jobsglitch.com/jobs/6afae3c04a5901cba78c5a3b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| ServiceNow | AI Identity Intern | Kirkland, Washington | $123k | 29d | [View](https://jobsglitch.com/jobs/6afacc5c4a5901cba788058d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| ServiceNow | AI Security Engineer Intern | San Diego, California | $131k | 29d | [View](https://jobsglitch.com/jobs/6afacc5c4a5901cba78805a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Summer 2027 - Software Engineer Intern | San Diego, CA, US +3 |  | 30d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a1d1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | AI Research Intern – Time Series Foundation Models | Sunnyvale, California |  | 30d | [View](https://jobsglitch.com/jobs/6afc0f2c60e7e1f8764b64c4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SAP IT Business Systeme | SAP iXp Intern - AI Scientist | Palo Alto, CA |  | 30d | [View](https://jobsglitch.com/jobs/6b095e5d338217d7eaaf0e8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SAP IT Business Systeme | SAP iXp Intern - Agentic AI Research PhD Associate | Palo Alto, CA |  | 30d | [View](https://jobsglitch.com/jobs/6b095e5d338217d7eaaf0e90?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| ServiceNow | Assoc AI Engineering (Cloud Security Automation) Intern | Santa Clara, CALIFORNIA | $104k | 30d | [View](https://jobsglitch.com/jobs/6afacc5c4a5901cba78805f3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NBCUniversal | Software Engineering Internships – Summer 2027 | Universal City, CA | $62k | 31d | [View](https://jobsglitch.com/jobs/6afa854388b8390c0be99b6d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Securitymetrics | Intern - Software Engineer | Orem, Utah |  | 31d | [View](https://jobsglitch.com/jobs/6afc3a12e1dcebb7b8d4d796?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Zotec Partners | Software Engineer Intern, RCI | Carmel, IN |  | 31d | [View](https://jobsglitch.com/jobs/6afc182660e7e1f876520c94?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -104,8 +106,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Shield | June 2027 Co-Op - Software Engineer Intern | Dallas, TX, US | $73k–$198k | 37d | [View](https://jobsglitch.com/jobs/6b0941ab26fa9ee04b21a336?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Direct Agents | AI Business Strategy &amp; Operations Intern | New York, NY |  | 37d | [View](https://jobsglitch.com/jobs/6afad9734a5901cba789ceff?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Wellmark, Inc. | Software Engineer Internship – AI Platform Team | Des Moines, IA · Remote |  | 40d | [View](https://jobsglitch.com/jobs/6afc1b3560e7e1f876539560?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| SOURCING/PIPELINE ONLY | AI Research Intern | CA +2 |  | 45d | [View](https://jobsglitch.com/jobs/6af9af9c88b8390c0be32bb2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Intuitive | AI Research Intern | CA +2 |  | 45d | [View](https://jobsglitch.com/jobs/6af833240f1db57d3c78832e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## How this list is built
 
