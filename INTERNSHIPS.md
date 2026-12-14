@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**99 roles at 57 companies.** 35% show the pay the employer published. Last changed 14 Dec 2026, 01:59 UTC.
+**98 roles at 56 companies.** 36% show the pay the employer published. Last changed 14 Dec 2026, 17:36 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -10,7 +10,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Eeho | Intern Conversion - Platform Software Engineer | United States | $70k–$148k | 2d | [View](https://jobsglitch.com/jobs/6b1d068b94d0fca45a883350?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Rescale | Intern - Software Engineer, Agent Platform | Remote |  | 3d | [View](https://jobsglitch.com/jobs/6b1c675b94d0fca45a57457c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Research Institute | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA |  | 3d | [View](https://jobsglitch.com/jobs/6b1c5ddd94d0fca45a543921?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Hologic | Co-op, Software Engineer | Marlborough, MA |  | 3d | [View](https://jobsglitch.com/jobs/6b1b8c3994d0fca45a0e05b2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | IBM | Data Science and AI Intern - Austin 2027 | Austin |  | 3d | [View](https://jobsglitch.com/jobs/6b1c4c3d94d0fca45a4e9abe?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA | $92k–$131k | 4d | [View](https://jobsglitch.com/jobs/6b1b36af94d0fca45af38e1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD) | San Jose, California | $125k | 4d | [View](https://jobsglitch.com/jobs/6b1ba34794d0fca45a15151e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
