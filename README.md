@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**136 roles at 98 companies.** 35% show the pay the employer published. Last changed 16 Dec 2026, 07:00 UTC.
+**135 roles at 97 companies.** 36% show the pay the employer published. Last changed 16 Dec 2026, 18:04 UTC.
 
-[Software engineering (122)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (97)](INTERNSHIPS.md)
+[Software engineering (122)](#software-engineering) · [Data, machine learning and AI (13)](#data-machine-learning-and-ai) · [Internships (97)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -141,7 +141,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 |---|---|---|---|---|---|
 | Leo | Junior Data Scientist | Remote, Oregon |  | today | [View](https://jobsglitch.com/jobs/6b21f418249465ff7b374512?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 1d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Careers Stonex | Associate, Applied AI &amp; Data Analytics | Birmingham, AL, US |  | 1d | [View](https://jobsglitch.com/jobs/6b21be09a956bdfa6db447cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA, US | $60k–$65k | 2d | [View](https://jobsglitch.com/jobs/6b202a8d94d0fca45a7d4fd4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 43North | Valene Health - Software Engineer I (Full-Stack – Healthcare AI Automation - Web Platform &amp; Backend) | Buffalo | $70k–$125k | 5d | [View](https://jobsglitch.com/jobs/6b1cc99e94d0fca45a747507?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

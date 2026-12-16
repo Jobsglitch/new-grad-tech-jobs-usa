@@ -2,16 +2,16 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**97 roles at 58 companies.** 34% show the pay the employer published. Last changed 16 Dec 2026, 07:00 UTC.
+**97 roles at 58 companies.** 34% show the pay the employer published. Last changed 16 Dec 2026, 18:04 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Mouser | ERP Software Engineer Intern | Mansfield, TX |  | today | [View](https://jobsglitch.com/jobs/6b22c927f0c6982f9fd7eba9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Empire State Realty Trust | AI Intern | New York | $47k | 1d | [View](https://jobsglitch.com/jobs/6b21faa4249465ff7b39d268?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning PhD Intern, Economics | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AbbVie | 2027 Global Patient Safety Advanced Capabilities &amp; AI Acceleration Intern | North Chicago, IL |  | 1d | [View](https://jobsglitch.com/jobs/6b21a4949553cd8bc116c060?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI GPU Optimization for Inference | Washington, Redmond |  | 1d | [View](https://jobsglitch.com/jobs/6b218dde9553cd8bc10eafb2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| ASI | Software Engineer Intern (Summer '27) | Boston, US |  | 1d | [View](https://jobsglitch.com/jobs/6b217ff294d0fca45aed2b6e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Corcept Therapeutics | Data Science &amp; Engineering Intern (Market Planning &amp; Operations) | Redwood City, California |  | 1d | [View](https://jobsglitch.com/jobs/6b217caa94d0fca45aec0711?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Machine Learning Platform Engineer (Internship) | Palo Alto, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b21865494d0fca45aefa3e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Allstate | Arity - Software Engineer Intern | NC (Remote) +1 |  | 1d | [View](https://jobsglitch.com/jobs/6adafc736b99b4e4b3246f19?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
