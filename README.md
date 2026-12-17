@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**129 roles at 93 companies.** 36% show the pay the employer published. Last changed 17 Dec 2026, 19:06 UTC.
+**134 roles at 97 companies.** 34% show the pay the employer published. Last changed 17 Dec 2026, 22:52 UTC.
 
-[Software engineering (117)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (108)](INTERNSHIPS.md)
+[Software engineering (120)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (110)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,6 +12,9 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Buildforce | Associate Software Engineer | Austin Office |  | today | [View](https://jobsglitch.com/jobs/6b245bf5f0c6982f9f67d281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Aerospace | Software Engineer I | Clearwater, FL |  | today | [View](https://jobsglitch.com/jobs/6b245959f0c6982f9f6710ec?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Twitch Interactive, Inc. | Software Engineer I, Creator Monetization | San Francisco, California |  | today | [View](https://jobsglitch.com/jobs/6b2461f9f0c6982f9f69b942?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hims &amp; Hers | R&amp;D Junior Formulation Developer | New Albany, Ohio |  | 1d | [View](https://jobsglitch.com/jobs/6b22e167f0c6982f9fe0ced6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | WGI | Software Engineer I | Austin, TX, US |  | 1d | [View](https://jobsglitch.com/jobs/6b21d54aacd2663472780b8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Red Arch Solutions | Jr. Cloud Software Engineer | Annapolis Junction, MD +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b22dde4f0c6982f9fdf6e4f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -134,6 +137,8 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Acosta | Client Data Analyst I | Bentonville, AR |  | today | [View](https://jobsglitch.com/jobs/6b2460c0f0c6982f9f695ff2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Evio | Associate AI Software Engineer | Remote |  | today | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | CLEAR - Corporate | Data Engineer I | New York, NY | $110k–$140k | today | [View](https://jobsglitch.com/jobs/6b241c28f0c6982f9f513b8b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 2d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

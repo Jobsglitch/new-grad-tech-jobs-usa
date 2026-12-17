@@ -2,19 +2,23 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**108 roles at 64 companies.** 31% show the pay the employer published. Last changed 17 Dec 2026, 19:06 UTC.
+**110 roles at 65 companies.** 29% show the pay the employer published. Last changed 17 Dec 2026, 22:52 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Schonfeld | 2027 Software Engineering Intern | Greenwich, Connecticut |  | today | [View](https://jobsglitch.com/jobs/6b2466c8f0c6982f9f6b3e7a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Honeywell | Cybersecurity Data Engineering &amp; AI/Analytics Intern | Charlotte, NC |  | today | [View](https://jobsglitch.com/jobs/6b245ff1f0c6982f9f6919fe?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Intuitive | Software Engineering Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b244751f0c6982f9f61342a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Geometric Software Engineer | San Francisco, CA |  | today | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Radiometry Software Engineering - Calibration &amp; Validation | San Francisco, CA |  | today | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935be?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Boston Scientific | Software Test Engineer Intern | Waltham, MA, US |  | today | [View](https://jobsglitch.com/jobs/6b243aadf0c6982f9f5ccc56?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA |  | today | [View](https://jobsglitch.com/jobs/6b24220cf0c6982f9f535470?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Watsco Inc. | Software Engineering Intern | Deerfield Beach, FL |  | today | [View](https://jobsglitch.com/jobs/6b23f5aef0c6982f9f428290?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | ECS FEDERAL LLC | Junior Data Engineer - Intern | FAIRFAX, VA |  | today | [View](https://jobsglitch.com/jobs/6b23f28df0c6982f9f414325?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | ECS FEDERAL LLC | Junior Software Engineer - Intern | FAIRFAX, VA |  | today | [View](https://jobsglitch.com/jobs/6b23f28df0c6982f9f414324?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Kiddeglobal | Software/AI Engineering Intern | Bradenton, FL |  | today | [View](https://jobsglitch.com/jobs/6b2441a7f0c6982f9f5f341d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | General Dynamics Mission Systems, Inc | Intern Software Engineer | Florham Park, NJ, US |  | today | [View](https://jobsglitch.com/jobs/6b23ff25f0c6982f9f46114a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Handshake | Software Engineer Intern | San Francisco, CA | $102k | today | [View](https://jobsglitch.com/jobs/6b233946f0c6982f9ffd987e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Figure | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b23406df0c6982f9f0066e3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Data Science PhD Intern | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Machine Learning &amp; AI | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b232df3f0c6982f9ff9d38b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Anduril Industries | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia |  | 1d | [View](https://jobsglitch.com/jobs/6b23051ef0c6982f9fecb070?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -68,8 +72,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Washington, Redmond |  | 15d | [View](https://jobsglitch.com/jobs/6b0f6652cd9baf68ca145e66?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capcomusa | Data Science &amp; Business Analytics Intern (Summer: 12-Week) | San Francisco, California |  | 15d | [View](https://jobsglitch.com/jobs/6b141698725b5aba2e610b0a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Data Science: PhD Internship Opportunities - Redmond | Washington, Redmond |  | 16d | [View](https://jobsglitch.com/jobs/6a9ad75b7839a35ed69343e0?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California; Seattle, Washington | $124k–$171k | 16d | [View](https://jobsglitch.com/jobs/6b0f413b7f80881422b237ba?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Texas Instruments | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX |  | 16d | [View](https://jobsglitch.com/jobs/6b0f24447f80881422a9fe3f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SharkNinja | Applied AI &amp; Analytics Intern | Needham, MA | $56k–$71k | 16d | [View](https://jobsglitch.com/jobs/6b0f0aa17f808814229de094?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Software Engineer: Fullstack Product (Web + Services) Intern Opportunities for University Students, | Washington, Redmond |  | 16d | [View](https://jobsglitch.com/jobs/6a740a94afa6cdbb5ecdc83f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Data Science Intern (TikTok Product) - 2027 Start (PhD) | San Jose, California | $114k | 16d | [View](https://jobsglitch.com/jobs/6b18a9a6e47e65238ac6a96a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
