@@ -2,16 +2,20 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**101 roles at 60 companies.** 33% show the pay the employer published. Last changed 17 Dec 2026, 00:16 UTC.
+**106 roles at 63 companies.** 32% show the pay the employer published. Last changed 17 Dec 2026, 06:11 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Handshake | Software Engineer Intern | San Francisco, CA | $102k | today | [View](https://jobsglitch.com/jobs/6b233946f0c6982f9ffd987e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Figure | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b23406df0c6982f9f0066e3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Church | Paid Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT |  | 1d | [View](https://jobsglitch.com/jobs/6b2344d0f0c6982f9f01e704?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Instacart | Data Science PhD Intern | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Planet | Intern, Machine Learning &amp; AI | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b232df3f0c6982f9ff9d38b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Anduril Industries | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia |  | 1d | [View](https://jobsglitch.com/jobs/6b23051ef0c6982f9fecb070?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Red Bull | 2027 Internship, Summer - Data Analytics &amp; CRM | Harrison, NJ |  | 1d | [View](https://jobsglitch.com/jobs/6b2311f2f0c6982f9ff0b233?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Boston Scientific | R&amp;D Research Data Science Intern | US |  | 1d | [View](https://jobsglitch.com/jobs/6b22f538f0c6982f9fe7b56f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Church | Data Scientist - Paid Intern | Salt Lake City, UT |  | 1d | [View](https://jobsglitch.com/jobs/6b230798f0c6982f9fed82c7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - Efficient AI | Washington, Redmond |  | 1d | [View](https://jobsglitch.com/jobs/6b22e204f0c6982f9fe0ff70?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Mouser | ERP Software Engineer Intern | Mansfield, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b22c927f0c6982f9fd7eba9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Empire State Realty Trust | AI Intern | New York | $47k | 2d | [View](https://jobsglitch.com/jobs/6b21faa4249465ff7b39d268?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning PhD Intern, Economics | Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -69,6 +73,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | TikTok | Data Science Intern (TikTok Product) - 2027 Start (PhD) | San Jose, California | $114k | 16d | [View](https://jobsglitch.com/jobs/6b18a9a6e47e65238ac6a96a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Direct Agents | AI Development Intern | New York, NY | $52k–$62k | 16d | [View](https://jobsglitch.com/jobs/6b10414e1445b104dff34438?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Netic | Software Engineer, Intern | San Francisco | $145k–$175k | 17d | [View](https://jobsglitch.com/jobs/6b0e113de612ad60d207137f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| 3aaf76d2-2fb9-45bb-924b-74704d022a82 | Software Development &amp; CRM Engineering Intern Summer 2027 | Washington, DC |  | 17d | [View](https://jobsglitch.com/jobs/6b2341b3f0c6982f9f00d4e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start (PhD) | San Jose, California | $125k | 21d | [View](https://jobsglitch.com/jobs/6b0ebaeb03c50d0f5b31fd59?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | AI Agent Research Engineer Project Intern (TikTok Generalized Arch) - 2027 Start | San Jose, California | $94k | 21d | [View](https://jobsglitch.com/jobs/6b0ebaeb03c50d0f5b31fd5a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer Intern (Data-Global E-Commerce-Search) - 2027 Start (PhD) | Seattle, Washington | $119k | 22d | [View](https://jobsglitch.com/jobs/6b0e5ee1e612ad60d216e263?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

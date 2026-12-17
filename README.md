@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**135 roles at 97 companies.** 36% show the pay the employer published. Last changed 17 Dec 2026, 00:16 UTC.
+**133 roles at 95 companies.** 37% show the pay the employer published. Last changed 17 Dec 2026, 06:11 UTC.
 
-[Software engineering (123)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (101)](INTERNSHIPS.md)
+[Software engineering (121)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (106)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -16,7 +16,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Hims &amp; Hers | R&amp;D Junior Formulation Developer | New Albany, Ohio |  | 1d | [View](https://jobsglitch.com/jobs/6b22e167f0c6982f9fe0ced6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Penske | Software Engineer I | Reading, PA +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b22da55f0c6982f9fde364a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | WGI | Software Engineer I | Austin, TX, US |  | 1d | [View](https://jobsglitch.com/jobs/6b21d54aacd2663472780b8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Red Arch Solutions | Jr. Cloud Software Engineer | Annapolis Junction, MD +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b22dde4f0c6982f9fdf6e4f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Junior 3D Graphics Software Engineer - KS | Overland Park, KS, US | $109k–$151k | 2d | [View](https://jobsglitch.com/jobs/6b21d8abacd2663472791d65?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Engine Software Engineer, Early Career | San Mateo, CA | $153k | 2d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc8e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Frontend Software Engineer, Early Career | San Mateo, CA | $153k | 2d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc91?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -64,7 +63,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | NIKE | Software Engineer I | Beaverton, Oregon · Remote |  | 15d | [View](https://jobsglitch.com/jobs/6b125eff8a6687c231a8197d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Fiserv | Software Development Engineering - Advisor I | Sunnyvale, California | $140k–$210k | 15d | [View](https://jobsglitch.com/jobs/6b10b98510738c209007f1ac?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Verkada | Embedded Software Engineer - University Graduate 2027 | San Mateo, CA | $120k–$140k | 16d | [View](https://jobsglitch.com/jobs/6b0f11f27f80881422a0f4fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Gruve | Junior Full Stack Developer | (Remote) |  | 16d | [View](https://jobsglitch.com/jobs/6b0f159b7f80881422a328eb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | PowerSchool Group LLC | Associate Software Engineer | Plano, TX, US |  | 16d | [View](https://jobsglitch.com/jobs/6b1016ab1445b104dfe2adcd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hartford Fire Ins. | Associate Software Engineer - Tech Catalyst Program (All Locations) | Hartford, CT +2 |  | 16d | [View](https://jobsglitch.com/jobs/6b1297a3606a0fc880f06f97?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Entry Level Software Engineer | Huntsville, AL |  | 16d | [View](https://jobsglitch.com/jobs/6b1090cf3446d0360730609f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
