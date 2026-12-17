@@ -2,19 +2,22 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**105 roles at 62 companies.** 31% show the pay the employer published. Last changed 17 Dec 2026, 13:20 UTC.
+**108 roles at 64 companies.** 31% show the pay the employer published. Last changed 17 Dec 2026, 19:06 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Planet | Intern, Geometric Software Engineer | San Francisco, CA |  | today | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Planet | Intern, Radiometry Software Engineering - Calibration &amp; Validation | San Francisco, CA |  | today | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935be?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA |  | today | [View](https://jobsglitch.com/jobs/6b24220cf0c6982f9f535470?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Watsco Inc. | Software Engineering Intern | Deerfield Beach, FL |  | today | [View](https://jobsglitch.com/jobs/6b23f5aef0c6982f9f428290?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| ECS FEDERAL LLC | Junior Data Engineer - Intern | FAIRFAX, VA |  | today | [View](https://jobsglitch.com/jobs/6b23f28df0c6982f9f414325?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| ECS FEDERAL LLC | Junior Software Engineer - Intern | FAIRFAX, VA |  | today | [View](https://jobsglitch.com/jobs/6b23f28df0c6982f9f414324?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| General Dynamics Mission Systems, Inc | Intern Software Engineer | Florham Park, NJ, US |  | today | [View](https://jobsglitch.com/jobs/6b23ff25f0c6982f9f46114a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Handshake | Software Engineer Intern | San Francisco, CA | $102k | today | [View](https://jobsglitch.com/jobs/6b233946f0c6982f9ffd987e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Figure | Embedded Software Engineering Intern \[Summer 2027\] | San Jose, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b23406df0c6982f9f0066e3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Church | Paid Data Analytics Intern - Meetinghouse Facilities | Salt Lake City, UT |  | 1d | [View](https://jobsglitch.com/jobs/6b2344d0f0c6982f9f01e704?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Data Science PhD Intern | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Machine Learning &amp; AI | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b232df3f0c6982f9ff9d38b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Anduril Industries | 2027 Software Engineer Intern - Connected Warfare | Washington, District of Columbia |  | 1d | [View](https://jobsglitch.com/jobs/6b23051ef0c6982f9fecb070?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Red Bull | 2027 Internship, Summer - Data Analytics &amp; CRM | Harrison, NJ |  | 1d | [View](https://jobsglitch.com/jobs/6b2311f2f0c6982f9ff0b233?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Boston Scientific | R&amp;D Research Data Science Intern | US |  | 1d | [View](https://jobsglitch.com/jobs/6b22f538f0c6982f9fe7b56f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Church | Data Scientist - Paid Intern | Salt Lake City, UT |  | 1d | [View](https://jobsglitch.com/jobs/6b230798f0c6982f9fed82c7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - Efficient AI | Washington, Redmond |  | 1d | [View](https://jobsglitch.com/jobs/6b22e204f0c6982f9fe0ff70?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Adimab | Antibody Machine Learning Graduate Student Internship | Mountain View, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b23dd1bf0c6982f9f3934e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Empire State Realty Trust | AI Intern | New York | $47k | 2d | [View](https://jobsglitch.com/jobs/6b21faa4249465ff7b39d268?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
