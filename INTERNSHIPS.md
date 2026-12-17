@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**106 roles at 63 companies.** 32% show the pay the employer published. Last changed 17 Dec 2026, 06:11 UTC.
+**105 roles at 62 companies.** 31% show the pay the employer published. Last changed 17 Dec 2026, 13:20 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -16,6 +16,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Boston Scientific | R&amp;D Research Data Science Intern | US |  | 1d | [View](https://jobsglitch.com/jobs/6b22f538f0c6982f9fe7b56f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Church | Data Scientist - Paid Intern | Salt Lake City, UT |  | 1d | [View](https://jobsglitch.com/jobs/6b230798f0c6982f9fed82c7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - Efficient AI | Washington, Redmond |  | 1d | [View](https://jobsglitch.com/jobs/6b22e204f0c6982f9fe0ff70?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Adimab | Antibody Machine Learning Graduate Student Internship | Mountain View, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b23dd1bf0c6982f9f3934e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Empire State Realty Trust | AI Intern | New York | $47k | 2d | [View](https://jobsglitch.com/jobs/6b21faa4249465ff7b39d268?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning Engineer, PhD Intern | Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Machine Learning PhD Intern, Economics | Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b21b1b6a956bdfa6db096fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -40,7 +41,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Dassault Systèmes | INTERNSHIP: Structures Software Engineer | Johnston |  | 9d | [View](https://jobsglitch.com/jobs/6b1948b9e47e65238afd39cd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, Generative AI Software Engineer | San Jose, California | $58k–$141k | 9d | [View](https://jobsglitch.com/jobs/6b179d7ee47e65238a727356?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA |  | 9d | [View](https://jobsglitch.com/jobs/6b175c76e47e65238a5ed978?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| G2 | AI Engineering Intern | Chicago, IL · Remote | $50k | 10d | [View](https://jobsglitch.com/jobs/6b17889ae47e65238a6c5fa9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | $146k | 10d | [View](https://jobsglitch.com/jobs/6b171830e47e65238a4bb77f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US |  | 10d | [View](https://jobsglitch.com/jobs/6b173789e47e65238a545f60?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Washington, Redmond |  | 10d | [View](https://jobsglitch.com/jobs/6b168279e47e65238a1ba6a5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -64,7 +64,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California | $58k–$141k | 15d | [View](https://jobsglitch.com/jobs/6b0f64fecd9baf68ca13e3cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Washington, Redmond |  | 15d | [View](https://jobsglitch.com/jobs/6b0f6652cd9baf68ca145e66?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capcomusa | Data Science &amp; Business Analytics Intern (Summer: 12-Week) | San Francisco, California |  | 15d | [View](https://jobsglitch.com/jobs/6b141698725b5aba2e610b0a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| IBM | Confluent Software Engineering Intern 2027 | United States |  | 15d | [View](https://jobsglitch.com/jobs/6b1061e41445b104dffd912f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Data Science: PhD Internship Opportunities - Redmond | Washington, Redmond |  | 16d | [View](https://jobsglitch.com/jobs/6a9ad75b7839a35ed69343e0?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Moloco | Machine Learning Engineer Intern (2027 Summer U.S.) | Menlo Park, California; Seattle, Washington | $124k–$171k | 16d | [View](https://jobsglitch.com/jobs/6b0f413b7f80881422b237ba?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Texas Instruments | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX |  | 16d | [View](https://jobsglitch.com/jobs/6b0f24447f80881422a9fe3f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

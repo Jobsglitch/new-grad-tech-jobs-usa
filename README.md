@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**133 roles at 95 companies.** 37% show the pay the employer published. Last changed 17 Dec 2026, 06:11 UTC.
+**131 roles at 93 companies.** 36% show the pay the employer published. Last changed 17 Dec 2026, 13:20 UTC.
 
-[Software engineering (121)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (106)](INTERNSHIPS.md)
+[Software engineering (120)](#software-engineering) · [Data, machine learning and AI (11)](#data-machine-learning-and-ai) · [Internships (105)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -44,7 +44,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | The Swift Group | Software Engineer (SWE Level 1 and 2) | Augusta, GA +1 |  | 9d | [View](https://jobsglitch.com/jobs/6b18b5e5e47e65238acb1642?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Peraton | Software Engineering, Associate - Herndon, VA | Herndon, VA, US | $66k–$106k | 9d | [View](https://jobsglitch.com/jobs/6b186c32e47e65238ab5713d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Textron | Software Engineer I | US-Maryland-Hunt Valley |  | 9d | [View](https://jobsglitch.com/jobs/6b17754ee47e65238a665638?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| DHI Group, Inc. | Associate Software Engineer | Denver, CO; Des Moines, IA; Field | $80k–$110k | 10d | [View](https://jobsglitch.com/jobs/6b174cc6e47e65238a59f043?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Mayo Career Site US | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN |  | 10d | [View](https://jobsglitch.com/jobs/6b173fdde47e65238a5688c7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Built Technologies | Software Engineer I - Internal Tooling | Nashville, Tennessee | $85k–$115k | 10d | [View](https://jobsglitch.com/jobs/6b177916e47e65238a680c22?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Interco | Junior Software Developer | St. Louis, MO | $60k–$65k | 10d | [View](https://jobsglitch.com/jobs/6b172029e47e65238a4de3b9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -141,7 +140,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 2d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA, US | $60k–$65k | 3d | [View](https://jobsglitch.com/jobs/6b202a8d94d0fca45a7d4fd4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| 43North | Valene Health - Software Engineer I (Full-Stack – Healthcare AI Automation - Web Platform &amp; Backend) | Buffalo | $70k–$125k | 6d | [View](https://jobsglitch.com/jobs/6b1cc99e94d0fca45a747507?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roku | AI Software Engineer, Early Careers | San Jose, California |  | 6d | [View](https://jobsglitch.com/jobs/6b1bba8494d0fca45a1d3721?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NVIDIA | Deep Learning Software Engineer, Inference and Model Optimization - New College Grad 2027 | US, CA, Santa Clara +1 · Remote |  | 17d | [View](https://jobsglitch.com/jobs/6b0ebf0303c50d0f5b335805?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Internet Brands | Associate AI Software Engineer | El Segundo, California | $60k | 24d | [View](https://jobsglitch.com/jobs/6b1bf92e94d0fca45a32c9dd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
