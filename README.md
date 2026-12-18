@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**134 roles at 96 companies.** 34% show the pay the employer published. Last changed 18 Dec 2026, 16:20 UTC.
+**139 roles at 99 companies.** 36% show the pay the employer published. Last changed 18 Dec 2026, 21:13 UTC.
 
-[Software engineering (122)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (104)](INTERNSHIPS.md)
+[Software engineering (126)](#software-engineering) · [Data, machine learning and AI (13)](#data-machine-learning-and-ai) · [Internships (112)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,12 +12,16 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Hedge Specialty | Software Engineer — New Grad | San Francisco - In Office | $150k–$180k | today | [View](https://jobsglitch.com/jobs/6b2586e6f0c6982f9fd22a7b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Portland, OR, Jr. Developer Program | Portland, Oregon |  | today | [View](https://jobsglitch.com/jobs/6b25a083f0c6982f9fdaa702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, Michigan |  | today | [View](https://jobsglitch.com/jobs/6b25a06cf0c6982f9fdaa04d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program | San Diego, California |  | today | [View](https://jobsglitch.com/jobs/6b25a06bf0c6982f9fda9feb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | $127k–$185k | 1d | [View](https://jobsglitch.com/jobs/6b24d7b4f0c6982f9f91a9db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | GM Financial United States | Software Development Engineer I | Arlington, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b24b32ff0c6982f9f8419c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Buildforce | Associate Software Engineer | Austin Office |  | 1d | [View](https://jobsglitch.com/jobs/6b245bf5f0c6982f9f67d281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Aerospace | Software Engineer I | Clearwater, FL |  | 1d | [View](https://jobsglitch.com/jobs/6b245959f0c6982f9f6710ec?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Lawelawe Defense Inc | Software Engineer - Associate | Fort Knox, KY · Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b2474d3f0c6982f9f6fc001?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Twitch Interactive, Inc. | Software Engineer I, Creator Monetization | San Francisco, California |  | 1d | [View](https://jobsglitch.com/jobs/6b2461f9f0c6982f9f69b942?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Twitch Interactive, Inc. | Software Engineer I, Creator Monetization | San Francisco, California | $148k | 1d | [View](https://jobsglitch.com/jobs/6b2461f9f0c6982f9f69b942?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hims &amp; Hers | R&amp;D Junior Formulation Developer | New Albany, Ohio |  | 2d | [View](https://jobsglitch.com/jobs/6b22e167f0c6982f9fe0ced6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | WGI | Software Engineer I | Austin, TX, US |  | 2d | [View](https://jobsglitch.com/jobs/6b21d54aacd2663472780b8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Red Arch Solutions | Jr. Cloud Software Engineer | Annapolis Junction, MD +1 |  | 2d | [View](https://jobsglitch.com/jobs/6b22dde4f0c6982f9fdf6e4f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -139,7 +143,8 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
-| Evio | Associate AI Software Engineer | Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Esri | Spatial Data Engineer I | Redlands, CA | $70k–$109k | today | [View](https://jobsglitch.com/jobs/6b257e46f0c6982f9fcf4fa2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Evio | Associate AI Software Engineer | Remote | $85k–$100k | 1d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 3d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 3d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capgemini | Junior AI-Native Software Engineer | Atlanta, GA, US | $60k–$65k | 4d | [View](https://jobsglitch.com/jobs/6b202a8d94d0fca45a7d4fd4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
