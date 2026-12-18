@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**104 roles at 61 companies.** 30% show the pay the employer published. Last changed 18 Dec 2026, 02:27 UTC.
+**102 roles at 60 companies.** 30% show the pay the employer published. Last changed 18 Dec 2026, 09:47 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -12,7 +12,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Intuitive | Software Engineering Intern | Sunnyvale, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b244751f0c6982f9f61342a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Geometric Software Engineer | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Radiometry Software Engineering - Calibration &amp; Validation | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b243124f0c6982f9f5935be?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Boston Scientific | Software Test Engineer Intern | Waltham, MA, US |  | 1d | [View](https://jobsglitch.com/jobs/6b243aadf0c6982f9f5ccc56?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | ECS FEDERAL LLC | Junior Software Engineer - Intern | FAIRFAX, VA |  | 1d | [View](https://jobsglitch.com/jobs/6b23f28df0c6982f9f414324?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Data Science PhD Intern | Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Planet | Intern, Machine Learning &amp; AI | San Francisco, CA |  | 2d | [View](https://jobsglitch.com/jobs/6b232df3f0c6982f9ff9d38b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -62,7 +61,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | AbbVie | 2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications | North Chicago, IL |  | 16d | [View](https://jobsglitch.com/jobs/6b105a761445b104dffb5557?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Calico | Intern, Machine Learning for Molecule Design (MS or PhD) | South San Francisco, CA |  | 16d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe282?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Calico | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD) | South San Francisco, CA |  | 16d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Calico | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA |  | 16d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe27e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California | $58k–$141k | 16d | [View](https://jobsglitch.com/jobs/6b0f64fecd9baf68ca13e3cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Washington, Redmond |  | 16d | [View](https://jobsglitch.com/jobs/6b0f6652cd9baf68ca145e66?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capcomusa | Data Science &amp; Business Analytics Intern (Summer: 12-Week) | San Francisco, California |  | 16d | [View](https://jobsglitch.com/jobs/6b141698725b5aba2e610b0a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

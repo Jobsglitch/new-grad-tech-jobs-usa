@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**134 roles at 97 companies.** 34% show the pay the employer published. Last changed 18 Dec 2026, 02:27 UTC.
+**136 roles at 98 companies.** 34% show the pay the employer published. Last changed 18 Dec 2026, 09:47 UTC.
 
-[Software engineering (120)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (104)](INTERNSHIPS.md)
+[Software engineering (122)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (102)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,6 +12,8 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | $127k–$185k | 1d | [View](https://jobsglitch.com/jobs/6b24d7b4f0c6982f9f91a9db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| GM Financial United States | Software Development Engineer I | Arlington, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b24b32ff0c6982f9f8419c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Buildforce | Associate Software Engineer | Austin Office |  | 1d | [View](https://jobsglitch.com/jobs/6b245bf5f0c6982f9f67d281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Aerospace | Software Engineer I | Clearwater, FL |  | 1d | [View](https://jobsglitch.com/jobs/6b245959f0c6982f9f6710ec?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Lawelawe Defense Inc | Software Engineer - Associate | Fort Knox, KY · Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b2474d3f0c6982f9f6fc001?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
