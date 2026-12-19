@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**143 roles at 100 companies.** 37% show the pay the employer published. Last changed 19 Dec 2026, 13:20 UTC.
+**150 roles at 101 companies.** 40% show the pay the employer published. Last changed 19 Dec 2026, 18:31 UTC.
 
-[Software engineering (129)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
+[Software engineering (136)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (107)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -17,7 +17,12 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | SteerBridge | Junior Software Engineer | Vienna, VA | $75k–$110k | 1d | [View](https://jobsglitch.com/jobs/6b25c865f0c6982f9fe6d0ab?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hedge Specialty | Software Engineer — New Grad | San Francisco - In Office | $150k–$180k | 1d | [View](https://jobsglitch.com/jobs/6b2586e6f0c6982f9fd22a7b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Goldman Sachs | Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas | Dallas, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b25ae6df0c6982f9fdf04b4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Twitch Interactive, Inc. | Software Engineer I, Product Engineering - Discovery &amp; Recommendations | San Francisco, California |  | 1d | [View](https://jobsglitch.com/jobs/6b25bd73f0c6982f9fe370c9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Twitch Interactive, Inc. | Software Engineer I, Product Engineering - Discovery &amp; Recommendations | San Francisco, California | $127k–$185k | 1d | [View](https://jobsglitch.com/jobs/6b25bd73f0c6982f9fe370c9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Tgh | Analytics Forward Deployed Software Engineer 1 | Florida-Tampa |  | 1d | [View](https://jobsglitch.com/jobs/6b25b76ef0c6982f9fe19258?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Portland, OR, Jr. Developer Program | Portland, Oregon | $63k | 1d | [View](https://jobsglitch.com/jobs/6b25a083f0c6982f9fdaa702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, Michigan | $63k | 1d | [View](https://jobsglitch.com/jobs/6b25a06cf0c6982f9fdaa04d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - San Diego, CA, Jr. Developer Program | San Diego, California | $63k | 1d | [View](https://jobsglitch.com/jobs/6b25a06bf0c6982f9fda9feb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Tas Tgh | Analytics Forward Deployed Software Engineer 1 | Florida-Tampa |  | 1d | [View](https://jobsglitch.com/jobs/6b259c32f0c6982f9fd9359f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch | Software Engineer I, Creator Monetization | San Francisco, CA | $127k–$185k | 2d | [View](https://jobsglitch.com/jobs/6b24d7b4f0c6982f9f91a9db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | GM Financial United States | Software Development Engineer I | Arlington, TX |  | 2d | [View](https://jobsglitch.com/jobs/6b24b32ff0c6982f9f8419c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Buildforce | Associate Software Engineer | Austin Office |  | 2d | [View](https://jobsglitch.com/jobs/6b245bf5f0c6982f9f67d281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -33,9 +38,14 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Roblox | \[2027\] Security Software Engineer, Early Career | San Mateo, CA | $153k | 4d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc94?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cherokee Federal | Junior MuleSoft Developer | United States · Remote | $90k–$105k | 4d | [View](https://jobsglitch.com/jobs/6b21ac55a956bdfa6daef912?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Software Engineer, New Grad — $180,000–$250,000/year | New York · Remote | $180k–$250k | 4d | [View](https://jobsglitch.com/jobs/6b20fa6494d0fca45ac057e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Seattle/Bellevue, WA, Jr. Developer Program | Seattle, Washington +1 | $63k | 4d | [View](https://jobsglitch.com/jobs/6b25a080f0c6982f9fdaa5f1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Sunnyvale, CA, Jr. Developer Program | Sunnyvale, California | $75k | 4d | [View](https://jobsglitch.com/jobs/6b25a080f0c6982f9fdaa5e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Arlington/Herndon, VA, Jr. Developer Program | Arlington, Virginia +1 | $63k | 4d | [View](https://jobsglitch.com/jobs/6b25a080f0c6982f9fdaa5d2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | J-Mack Technologies | Java Software Engineer (Junior Level) | United States · Remote | $60k–$65k | 4d | [View](https://jobsglitch.com/jobs/6b22071372e50a78623ee481?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capgemini | Junior SQL Data Lineage Analyst / Teradata SQL Developer | Columbia, SC, US | $61k–$66k | 4d | [View](https://jobsglitch.com/jobs/6b2154fc94d0fca45adc98ae?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Peraton | Junior Software Engineer - Java - Space Missions | Herndon, VA, US | $86k–$138k | 5d | [View](https://jobsglitch.com/jobs/6b20192694d0fca45a78871c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - Austin, TX, Jr. Developer Program | Austin, Texas | $63k | 5d | [View](https://jobsglitch.com/jobs/6b25a085f0c6982f9fdaa7a1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon.com Services LLC | Jr. Software Development Engineer - New York, NY, Jr. Developer Program | New York | $75k | 5d | [View](https://jobsglitch.com/jobs/6b25a085f0c6982f9fdaa79d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Coats | Embedded Software Engineer I | LaVergne, TN |  | 5d | [View](https://jobsglitch.com/jobs/6b209f0f94d0fca45aa256cb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SpaceX | New Graduate Software Engineer (Starshield) | Hawthorne, CA |  | 8d | [View](https://jobsglitch.com/jobs/6b1c9f5494d0fca45a662f08?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | World View | Software Engineer I (Entry Level) | Tucson, AZ | $75k–$90k | 8d | [View](https://jobsglitch.com/jobs/6b1c723794d0fca45a5a69ff?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -43,7 +53,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Netic | Software Engineer, Product (New Grad) | San Francisco | $145k–$330k | 8d | [View](https://jobsglitch.com/jobs/6b1b548994d0fca45afc096d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Zotec Partners | Software Engineer I | Carmel, IN |  | 8d | [View](https://jobsglitch.com/jobs/6b1c53be94d0fca45a514c17?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AgentDynamics | Forward Deployed Software Engineer (Early Career) | San Francisco Bay Area |  | 9d | [View](https://jobsglitch.com/jobs/6b264b1af0c6982f9f138e76?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Omitron, Inc. | SOLACE - Junior Software Test Engineer | Colorado Springs, CO | $90k–$120k | 9d | [View](https://jobsglitch.com/jobs/6b1b538c94d0fca45afbcb79?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch Interactive, Inc. | Software Engineer I, Payments | San Francisco, California | $127k–$185k | 9d | [View](https://jobsglitch.com/jobs/6b1b3a8a94d0fca45af471ea?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | nCino, Inc. | Associate Software Engineer - AWS Platform | US - North Carolina - HQ | $72k–$105k | 10d | [View](https://jobsglitch.com/jobs/6b19e059e47e65238a2c5631?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Sinclair Broadcast Group | Associate Engineer, Software Development | Seattle, WA | $92k | 10d | [View](https://jobsglitch.com/jobs/6b19ab0fe47e65238a1da7c4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -57,8 +66,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Textron | Software Engineer I | US-Maryland-Hunt Valley |  | 11d | [View](https://jobsglitch.com/jobs/6b17754ee47e65238a665638?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Mayo Career Site US | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN |  | 12d | [View](https://jobsglitch.com/jobs/6b23b75ff0c6982f9f2c2a02?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Built Technologies | Software Engineer I - Internal Tooling | Nashville, Tennessee | $85k–$115k | 12d | [View](https://jobsglitch.com/jobs/6b177916e47e65238a680c22?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Interco | Junior Software Developer | St. Louis, MO | $60k–$65k | 12d | [View](https://jobsglitch.com/jobs/6b172029e47e65238a4de3b9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Optimizely | Junior Web Developer | New York, NY |  | 12d | [View](https://jobsglitch.com/jobs/6b16c4d8e47e65238a314915?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US +1 | $82k–$123k | 12d | [View](https://jobsglitch.com/jobs/6b16485ae47e65238a0a9917?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Textron | 2027 Software Engineer I (Electronic Systems) - Hunt Valley, MD | US-Maryland-Hunt Valley |  | 14d | [View](https://jobsglitch.com/jobs/6b13732bb55cab6e801db5df?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Affirm | Software Engineer I, Backend | Remote US |  | 15d | [View](https://jobsglitch.com/jobs/6b131b2d58a48a42197aeacc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -146,7 +153,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
-| Goldman Sachs | The Core Engineering, Shared Services, Data Engineering, Associate, Dallas: | Dallas, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b25ae6df0c6982f9fdf04b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| City of New York | Data Analyst - Data Analytics and Reporting | New York, NY |  | today | [View](https://jobsglitch.com/jobs/6b26807af0c6982f9f2692f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Esri | Spatial Data Engineer I | Redlands, CA | $70k–$109k | 1d | [View](https://jobsglitch.com/jobs/6b257e46f0c6982f9fcf4fa2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Evio | Associate AI Software Engineer | Remote | $85k–$100k | 2d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 4d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
