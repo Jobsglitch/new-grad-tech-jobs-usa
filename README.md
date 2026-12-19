@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**140 roles at 98 companies.** 36% show the pay the employer published. Last changed 19 Dec 2026, 00:39 UTC.
+**141 roles at 98 companies.** 37% show the pay the employer published. Last changed 19 Dec 2026, 06:24 UTC.
 
-[Software engineering (126)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (108)](INTERNSHIPS.md)
+[Software engineering (127)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,6 +12,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Twitch | Software Engineer I, Product Engineering - Discovery &amp; Recommendations | San Francisco, CA | $127k–$185k | 1d | [View](https://jobsglitch.com/jobs/6b25edf3f0c6982f9ff385ae?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | GM Financial United States | Software Development Engineer I, II &amp; III (C#, .NET, Azure) | Irving, TX |  | 1d | [View](https://jobsglitch.com/jobs/6b25c871f0c6982f9fe6d31a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SteerBridge | Junior Software Engineer | Vienna, VA | $75k–$110k | 1d | [View](https://jobsglitch.com/jobs/6b25c865f0c6982f9fe6d0ab?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hedge Specialty | Software Engineer — New Grad | San Francisco - In Office | $150k–$180k | 1d | [View](https://jobsglitch.com/jobs/6b2586e6f0c6982f9fd22a7b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
