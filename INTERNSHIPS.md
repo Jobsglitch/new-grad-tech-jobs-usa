@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**100 roles at 59 companies.** 31% show the pay the employer published. Last changed 19 Dec 2026, 06:24 UTC.
+**100 roles at 61 companies.** 31% show the pay the employer published. Last changed 19 Dec 2026, 13:20 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -28,6 +28,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Allstate | Arity - Software Engineer Intern | NC (Remote) +1 |  | 4d | [View](https://jobsglitch.com/jobs/6adafc736b99b4e4b3246f19?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Red Bull | 2027 Internship, Summer - Data Science | Morristown, NJ |  | 4d | [View](https://jobsglitch.com/jobs/6b20ee1c94d0fca45abb781d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Skydio | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California |  | 5d | [View](https://jobsglitch.com/jobs/6b20590a94d0fca45a8c2c17?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| 82c90207-af7d-495b-b437-aa9a4c72f4e8 | Computer Science/Software Engineering Intern | Largo, FL |  | 5d | [View](https://jobsglitch.com/jobs/6b26296ef0c6982f9f07b6a2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Research Institute | Human-Centered AI Research Intern, Human Computer Interaction | Los Altos, CA |  | 8d | [View](https://jobsglitch.com/jobs/6b1c5ddd94d0fca45a543921?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA | $92k–$131k | 9d | [View](https://jobsglitch.com/jobs/6b1b36af94d0fca45af38e1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD) | San Jose, California | $125k | 9d | [View](https://jobsglitch.com/jobs/6b1ba34794d0fca45a15151e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -42,6 +43,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Dassault Systèmes | INTERNSHIP: Structures Software Engineer | Johnston |  | 11d | [View](https://jobsglitch.com/jobs/6b1948b9e47e65238afd39cd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, Generative AI Software Engineer | San Jose, California | $58k–$141k | 11d | [View](https://jobsglitch.com/jobs/6b179d7ee47e65238a727356?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA |  | 11d | [View](https://jobsglitch.com/jobs/6b175c76e47e65238a5ed978?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Austin Sensing Company | Software Test Engineer Intern | Austin, TX |  | 12d | [View](https://jobsglitch.com/jobs/6b264b1bf0c6982f9f1391ed?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | $146k | 12d | [View](https://jobsglitch.com/jobs/6b171830e47e65238a4bb77f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US |  | 12d | [View](https://jobsglitch.com/jobs/6b173789e47e65238a545f60?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Washington, Redmond |  | 12d | [View](https://jobsglitch.com/jobs/6b168279e47e65238a1ba6a5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -59,8 +61,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | GoFundMe | Machine Learning Engineer Intern, Summer 2027 | San Francisco, CA |  | 17d | [View](https://jobsglitch.com/jobs/6b10fc4595371b7a8322a282?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AbbVie | 2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications | North Chicago, IL |  | 17d | [View](https://jobsglitch.com/jobs/6b105a761445b104dffb5557?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Calico | Intern, Machine Learning for Molecule Design (MS or PhD) | South San Francisco, CA |  | 17d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe282?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Calico | Intern, Machine Learning for Medical Imaging and Genetics in Human Cohorts (MS or PhD) | South San Francisco, CA |  | 17d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe281?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Calico | Intern, Machine Learning and Genomics (MS or PhD) | South San Francisco, CA |  | 17d | [View](https://jobsglitch.com/jobs/6b0ffed81445b104dfdbe27e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California | $58k–$141k | 17d | [View](https://jobsglitch.com/jobs/6b0f64fecd9baf68ca13e3cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Washington, Redmond |  | 17d | [View](https://jobsglitch.com/jobs/6b0f6652cd9baf68ca145e66?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capcomusa | Data Science &amp; Business Analytics Intern (Summer: 12-Week) | San Francisco, California |  | 17d | [View](https://jobsglitch.com/jobs/6b141698725b5aba2e610b0a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

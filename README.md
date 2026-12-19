@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**141 roles at 98 companies.** 37% show the pay the employer published. Last changed 19 Dec 2026, 06:24 UTC.
+**143 roles at 100 companies.** 37% show the pay the employer published. Last changed 19 Dec 2026, 13:20 UTC.
 
-[Software engineering (127)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
+[Software engineering (129)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -42,6 +42,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Fortive | Associate Software Engineer | Austin, TX, US +3 |  | 8d | [View](https://jobsglitch.com/jobs/6b1c982b94d0fca45a64199a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Netic | Software Engineer, Product (New Grad) | San Francisco | $145k–$330k | 8d | [View](https://jobsglitch.com/jobs/6b1b548994d0fca45afc096d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Zotec Partners | Software Engineer I | Carmel, IN |  | 8d | [View](https://jobsglitch.com/jobs/6b1c53be94d0fca45a514c17?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| AgentDynamics | Forward Deployed Software Engineer (Early Career) | San Francisco Bay Area |  | 9d | [View](https://jobsglitch.com/jobs/6b264b1af0c6982f9f138e76?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Omitron, Inc. | SOLACE - Junior Software Test Engineer | Colorado Springs, CO | $90k–$120k | 9d | [View](https://jobsglitch.com/jobs/6b1b538c94d0fca45afbcb79?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch Interactive, Inc. | Software Engineer I, Payments | San Francisco, California | $127k–$185k | 9d | [View](https://jobsglitch.com/jobs/6b1b3a8a94d0fca45af471ea?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | nCino, Inc. | Associate Software Engineer - AWS Platform | US - North Carolina - HQ | $72k–$105k | 10d | [View](https://jobsglitch.com/jobs/6b19e059e47e65238a2c5631?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -105,6 +106,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Sierra Nevada | Software Engineer I | Lone Tree, CO |  | 26d | [View](https://jobsglitch.com/jobs/6b05cf46e1f561eb4b0db46b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Sierra Nevada | Software Engineer I (Current Military Fellows Only) | Southern Pines, NC · Remote |  | 26d | [View](https://jobsglitch.com/jobs/6b05cf46e1f561eb4b0db46a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Wsrb | Software Engineer I | Seattle, Washington · Remote |  | 26d | [View](https://jobsglitch.com/jobs/6b04746b992725a58fae0409?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Secureframe | Software Engineer, New Grad | New York, NY | $100k–$120k | 28d | [View](https://jobsglitch.com/jobs/6b264b2bf0c6982f9f13bc90?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Sopra Steria | Embedded Software Verification Engineer (Entry Level) | Platteville, WI · Remote |  | 30d | [View](https://jobsglitch.com/jobs/6aff6803ef67776c32d62f10?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Formlabs | Embedded Software Engineer - Entry Level | Boston, MA |  | 30d | [View](https://jobsglitch.com/jobs/6aff432eace2179470181ca7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Acist Medical Systems | Software Engineer I - Bracco Medical Technologies | Eden Prairie, Minnesota, 55344 |  | 30d | [View](https://jobsglitch.com/jobs/6b0736f68ad6e6ea71bf3641?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
