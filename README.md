@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**148 roles at 99 companies.** 41% show the pay the employer published. Last changed 20 Dec 2026, 06:31 UTC.
+**147 roles at 98 companies.** 41% show the pay the employer published. Last changed 20 Dec 2026, 13:29 UTC.
 
-[Software engineering (134)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (105)](INTERNSHIPS.md)
+[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (104)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -141,7 +141,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Boeing | Associate Software Engineer | Heath, OH +1 |  | 38d | [View](https://jobsglitch.com/jobs/6af90dd988b8390c0bd5641b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Boeing | Entry-Level Missions Systems Software Engineer - Embedded | Berkeley, MO +1 |  | 38d | [View](https://jobsglitch.com/jobs/6af90dd988b8390c0bd56406?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | General Dynamics Mission Systems, Inc | Platform Services Software Engineer – Entry Level sign-on &amp; referral bonus | Scottsdale, AZ, US · Remote | $86k–$95k | 38d | [View](https://jobsglitch.com/jobs/6b0b3b4acaa89ef76b160943?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CDK | Associate Software Engineer | Austin, TX +1 · Remote |  | 38d | [View](https://jobsglitch.com/jobs/6af54f716b99b4e4b3c434f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125 | Arlington, VA, US |  | 39d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a2a0?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Arlington, VA, US |  | 39d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a2a2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - Perception - New Grad - 6135 | Arlington, VA, US |  | 39d | [View](https://jobsglitch.com/jobs/6b0941a926fa9ee04b21a122?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
