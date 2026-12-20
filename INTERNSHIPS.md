@@ -2,10 +2,12 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**105 roles at 63 companies.** 29% show the pay the employer published. Last changed 20 Dec 2026, 18:32 UTC.
+**107 roles at 64 companies.** 28% show the pay the employer published. Last changed 20 Dec 2026, 22:31 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| AbbVie | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) | North Chicago, IL |  | today | [View](https://jobsglitch.com/jobs/6b284ae0f0c6982f9fbea18b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Boston Public Health Commission | AI Engineer Intern | Boston, MA |  | today | [View](https://jobsglitch.com/jobs/6b2845f6f0c6982f9fbd2360?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Exowatt | Physical Systems &amp; AI Spring Intern (Austin) | Austin, TX +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b269c77f0c6982f9f305e2e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Church | Business and Data Analyst (Full time, Paid Intern) - Special Projects Department | Salt Lake City, UT |  | 2d | [View](https://jobsglitch.com/jobs/6b25f93af0c6982f9ff76a1d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI Systems Architecture &amp; Codesign | California, Mountain View +1 |  | 2d | [View](https://jobsglitch.com/jobs/6b25c872f0c6982f9fe6d336?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
