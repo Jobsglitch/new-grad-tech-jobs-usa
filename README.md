@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**146 roles at 97 companies.** 40% show the pay the employer published. Last changed 21 Dec 2026, 09:13 UTC.
+**147 roles at 98 companies.** 39% show the pay the employer published. Last changed 21 Dec 2026, 19:12 UTC.
 
-[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (13)](#data-machine-learning-and-ai) · [Internships (104)](INTERNSHIPS.md)
+[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (105)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -144,12 +144,13 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Shield | Engineer I, Software - Autonomous Pilot Integration - New Grad - 6125 | Arlington, VA, US |  | 40d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a2a0?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - Autonomy Capabilities - New Grad - 6129 | Arlington, VA, US |  | 40d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a2a2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - Perception - New Grad - 6135 | Arlington, VA, US |  | 40d | [View](https://jobsglitch.com/jobs/6b0941a926fa9ee04b21a122?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Amazon Dedicated Cloud (ADC) | Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027 | Seattle, Washington | $129k | 41d | [View](https://jobsglitch.com/jobs/6af43c6f6b99b4e4b3a8eab6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Amazon Dedicated Cloud (ADC) | Software Development Engineer, Amazon Dedicated Cloud, Early Career - 2027 | Seattle, Washington |  | 41d | [View](https://jobsglitch.com/jobs/6af43c6f6b99b4e4b3a8eab6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## Data, machine learning and AI
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| All | Data Engineering Associate | Des Moines, IA |  | today | [View](https://jobsglitch.com/jobs/6b2973fff0c6982f9f1cd4a4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | City of New York | Data Analyst - Data Analytics and Reporting | New York, NY |  | 2d | [View](https://jobsglitch.com/jobs/6b26807af0c6982f9f2692f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Evio | Associate AI Software Engineer | Remote | $85k–$100k | 4d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 6d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
