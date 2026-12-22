@@ -2,17 +2,16 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**102 roles at 63 companies.** 27% show the pay the employer published. Last changed 22 Dec 2026, 09:04 UTC.
+**100 roles at 60 companies.** 27% show the pay the employer published. Last changed 22 Dec 2026, 16:54 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Bosch Group | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b2a967ac79b1b1315e149f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | AI/ML: Foundation Models - Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b29c178f0c6982f9f34c5a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | BEUMER Group | AI Development Intern | Somerset, New Jersey |  | 1d | [View](https://jobsglitch.com/jobs/6b299c3ff0c6982f9f29576e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bessemer Trust | Software Engineering Intern | Woodbridge, NJ |  | 1d | [View](https://jobsglitch.com/jobs/6b29d68bf0c6982f9f3b0f1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Airbnb | Data Science Intern, Guest &amp; Host (PhD) | San Francisco, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b297d63f0c6982f9f1fd2b9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - MSR AI Interaction and Learning | California, Mountain View +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b297baff0c6982f9f1f429c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Henry Ford Health | 2027 Summer College Intern Data Analytics (Hybrid in Troy, MI) - Health Alliance Plan | Troy, MI |  | 1d | [View](https://jobsglitch.com/jobs/6b297984f0c6982f9f1e8496?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Centerfield | Software Engineer Intern (6-Month) | Los Angeles, California | $62k | 1d | [View](https://jobsglitch.com/jobs/6b29f272f0c6982f9f438295?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Industries | Software Project Engineer Intern (Summer 2027) | Louisville, KY |  | 2d | [View](https://jobsglitch.com/jobs/6b285cd6f0c6982f9fc44884?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AbbVie | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) | North Chicago, IL |  | 2d | [View](https://jobsglitch.com/jobs/6b284ae0f0c6982f9fbea18b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Boston Public Health Commission | AI Engineer Intern | Boston, MA |  | 2d | [View](https://jobsglitch.com/jobs/6b2845f6f0c6982f9fbd2360?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -35,7 +34,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Woven by Toyota | Machine Learning Platform Engineer (Internship) | Palo Alto, CA |  | 7d | [View](https://jobsglitch.com/jobs/6b21865494d0fca45aefa3e9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Allstate | Arity - Software Engineer Intern | NC (Remote) +1 |  | 7d | [View](https://jobsglitch.com/jobs/6adafc736b99b4e4b3246f19?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Red Bull | 2027 Internship, Summer - Data Science | Morristown, NJ |  | 7d | [View](https://jobsglitch.com/jobs/6b20ee1c94d0fca45abb781d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| IBM | AI Native Hardware &amp; Software Codesign internship 2027 | United States |  | 7d | [View](https://jobsglitch.com/jobs/6b29ab49f0c6982f9f2de0b9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Skydio | Wireless Software Engineer Intern - Summer 2027 | San Mateo, California |  | 8d | [View](https://jobsglitch.com/jobs/6b20590a94d0fca45a8c2c17?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 95f44138-584e-4596-919d-a00b1adb4bed | Summer Psychometrics &amp; Data Science Intern | Johns Creek, GA |  | 8d | [View](https://jobsglitch.com/jobs/6b2a0ee9f0c6982f9f4cd9f3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 82c90207-af7d-495b-b437-aa9a4c72f4e8 | Computer Science/Software Engineering Intern | Largo, FL |  | 8d | [View](https://jobsglitch.com/jobs/6b26296ef0c6982f9f07b6a2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

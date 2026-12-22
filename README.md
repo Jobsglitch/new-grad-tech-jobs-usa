@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**152 roles at 101 companies.** 39% show the pay the employer published. Last changed 22 Dec 2026, 09:04 UTC.
+**152 roles at 101 companies.** 39% show the pay the employer published. Last changed 22 Dec 2026, 16:54 UTC.
 
-[Software engineering (139)](#software-engineering) · [Data, machine learning and AI (13)](#data-machine-learning-and-ai) · [Internships (102)](INTERNSHIPS.md)
+[Software engineering (140)](#software-engineering) · [Data, machine learning and AI (12)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -23,6 +23,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | SteerBridge | Junior Software Engineer | Vienna, VA | $75k–$110k | 4d | [View](https://jobsglitch.com/jobs/6b25c865f0c6982f9fe6d0ab?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Hedge Specialty | Software Engineer — New Grad | San Francisco - In Office | $150k–$180k | 4d | [View](https://jobsglitch.com/jobs/6b2586e6f0c6982f9fd22a7b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Goldman Sachs | Corporate Treasury, Payments Platform, Software Engineering, Associate, Dallas | Dallas, TX |  | 4d | [View](https://jobsglitch.com/jobs/6b25ae6df0c6982f9fdf04b4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Sgi | Associate Software Safety Engineer | Huntsville, Alabama |  | 4d | [View](https://jobsglitch.com/jobs/6b2a780239c9bfe9b7bf710b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch Interactive, Inc. | Software Engineer I, Product Engineering - Discovery &amp; Recommendations | San Francisco, California | $127k–$185k | 4d | [View](https://jobsglitch.com/jobs/6b25bd73f0c6982f9fe370c9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Jr. Software Development Engineer - Portland, OR, Jr. Developer Program | Portland, Oregon | $63k | 4d | [View](https://jobsglitch.com/jobs/6b25a083f0c6982f9fdaa702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Jr. Software Development Engineer - Detroit, MI, Jr. Developer Program | Detroit, Michigan | $63k | 4d | [View](https://jobsglitch.com/jobs/6b25a06cf0c6982f9fdaa04d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -156,7 +157,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
-| CapTech Consulting | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA |  | 1d | [View](https://jobsglitch.com/jobs/6b2995bff0c6982f9f27535a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Evio | Associate AI Software Engineer | Remote | $85k–$100k | 5d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 7d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 7d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
