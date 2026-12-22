@@ -2,15 +2,16 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**100 roles at 60 companies.** 27% show the pay the employer published. Last changed 22 Dec 2026, 16:54 UTC.
+**101 roles at 60 companies.** 28% show the pay the employer published. Last changed 22 Dec 2026, 22:06 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Northwell | Software Engineer Intern, Urology | Lake Success, Nassau |  | today | [View](https://jobsglitch.com/jobs/6b2aefbbb921867823e3b6b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $146k | today | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b2a967ac79b1b1315e149f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | AI/ML: Foundation Models - Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b29c178f0c6982f9f34c5a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | BEUMER Group | AI Development Intern | Somerset, New Jersey |  | 1d | [View](https://jobsglitch.com/jobs/6b299c3ff0c6982f9f29576e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Bessemer Trust | Software Engineering Intern | Woodbridge, NJ |  | 1d | [View](https://jobsglitch.com/jobs/6b29d68bf0c6982f9f3b0f1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - MSR AI Interaction and Learning | California, Mountain View +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b297baff0c6982f9f1f429c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Industries | Software Project Engineer Intern (Summer 2027) | Louisville, KY |  | 2d | [View](https://jobsglitch.com/jobs/6b285cd6f0c6982f9fc44884?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AbbVie | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) | North Chicago, IL |  | 2d | [View](https://jobsglitch.com/jobs/6b284ae0f0c6982f9fbea18b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
