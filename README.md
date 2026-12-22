@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**153 roles at 102 companies.** 39% show the pay the employer published. Last changed 22 Dec 2026, 01:34 UTC.
+**152 roles at 101 companies.** 39% show the pay the employer published. Last changed 22 Dec 2026, 09:04 UTC.
 
-[Software engineering (139)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (100)](INTERNSHIPS.md)
+[Software engineering (139)](#software-engineering) · [Data, machine learning and AI (13)](#data-machine-learning-and-ai) · [Internships (102)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -157,7 +157,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
 | CapTech Consulting | Data Engineering Associate Consultant (Graduating Dec 2026 - Summer 2027) | Richmond, VA |  | 1d | [View](https://jobsglitch.com/jobs/6b2995bff0c6982f9f27535a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| All | Data Engineering Associate | Des Moines, IA |  | 1d | [View](https://jobsglitch.com/jobs/6b2973fff0c6982f9f1cd4a4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Evio | Associate AI Software Engineer | Remote | $85k–$100k | 5d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 7d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | 24-MAG | Remote \| Junior Machine Learning Engineer | New York · Remote |  | 7d | [View](https://jobsglitch.com/jobs/6b20fa6394d0fca45ac05645?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
