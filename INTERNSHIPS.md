@@ -2,10 +2,13 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**99 roles at 59 companies.** 28% show the pay the employer published. Last changed 23 Dec 2026, 17:56 UTC.
+**101 roles at 62 companies.** 27% show the pay the employer published. Last changed 23 Dec 2026, 23:09 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | today | [View](https://jobsglitch.com/jobs/6b2c44fcbd24a8afd4c75147?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| OceanX | Data &amp; AI Intern | New York City, NY |  | today | [View](https://jobsglitch.com/jobs/6b2c3eefbd24a8afd4c57055?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Wavestone | Internship Summer 2027 - Undergraduate Level (Data &amp; AI) | Pittsburgh, PA |  | today | [View](https://jobsglitch.com/jobs/6b2c1d20bd24a8afd4b9db48?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Northwell | Software Engineer Intern, Urology | Lake Success, Nassau |  | 1d | [View](https://jobsglitch.com/jobs/6b2aefbbb921867823e3b6b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $146k | 1d | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -51,7 +54,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Samsung Semiconductor | Intern, Generative AI Software Engineer | San Jose, California | $58k–$141k | 15d | [View](https://jobsglitch.com/jobs/6b179d7ee47e65238a727356?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA |  | 15d | [View](https://jobsglitch.com/jobs/6b175c76e47e65238a5ed978?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Austin Sensing Company | Software Test Engineer Intern | Austin, TX |  | 16d | [View](https://jobsglitch.com/jobs/6b264b1bf0c6982f9f1391ed?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Waymo | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer | Mountain View, California | $146k | 16d | [View](https://jobsglitch.com/jobs/6b171830e47e65238a4bb77f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US |  | 16d | [View](https://jobsglitch.com/jobs/6b173789e47e65238a545f60?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Washington, Redmond |  | 16d | [View](https://jobsglitch.com/jobs/6b168279e47e65238a1ba6a5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Dassault Systèmes | INTERNSHIP - CFD QA Software Engineer | Waltham |  | 16d | [View](https://jobsglitch.com/jobs/6b17978ce47e65238a70c3f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
