@@ -2,13 +2,12 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**100 roles at 60 companies.** 28% show the pay the employer published. Last changed 23 Dec 2026, 10:19 UTC.
+**99 roles at 59 companies.** 28% show the pay the employer published. Last changed 23 Dec 2026, 17:56 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
 | Northwell | Software Engineer Intern, Urology | Lake Success, Nassau |  | 1d | [View](https://jobsglitch.com/jobs/6b2aefbbb921867823e3b6b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $146k | 1d | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Lam Research | Summer 2027 - Internal Audit Data Analytics Intern - MS/MBA | Tualatin, OR, US |  | 1d | [View](https://jobsglitch.com/jobs/6b2b07311b5a17b90b8d3be8?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | AI/ML: Foundation Models - Intern | Sunnyvale, CA |  | 1d | [View](https://jobsglitch.com/jobs/6b29c178f0c6982f9f34c5a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | BEUMER Group | AI Development Intern | Somerset, New Jersey |  | 2d | [View](https://jobsglitch.com/jobs/6b299c3ff0c6982f9f29576e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
