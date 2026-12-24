@@ -2,12 +2,13 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**103 roles at 63 companies.** 26% show the pay the employer published. Last changed 24 Dec 2026, 03:25 UTC.
+**103 roles at 63 companies.** 26% show the pay the employer published. Last changed 24 Dec 2026, 11:38 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
 | Cinfin | Student Opportunities - Data Science Intern - Summer 2027 (Hybrid) | OH-Fairfield |  | today | [View](https://jobsglitch.com/jobs/6b2c8f06bd24a8afd4df5d7e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | AI Research Intern | Sunnyvale, CA |  | today | [View](https://jobsglitch.com/jobs/6b2c6bd7bd24a8afd4d314b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Realm Labs | Machine Learning Research Intern (Spring/Summer 2027) | Sunnyvale, CA +1 |  | 1d | [View](https://jobsglitch.com/jobs/6b2cb632bd24a8afd4ecba94?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | 1d | [View](https://jobsglitch.com/jobs/6b2c44fcbd24a8afd4c75147?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | DFO Referrals | Data &amp; AI Intern | New York City, NY |  | 1d | [View](https://jobsglitch.com/jobs/6b2c602fbd24a8afd4cf99fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | OceanX | Data &amp; AI Intern | New York City, NY |  | 1d | [View](https://jobsglitch.com/jobs/6b2c3eefbd24a8afd4c57055?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -55,7 +56,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Dassault Systèmes | INTERNSHIP: Structures Software Engineer | Johnston |  | 16d | [View](https://jobsglitch.com/jobs/6b1948b9e47e65238afd39cd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, Generative AI Software Engineer | San Jose, California | $58k–$141k | 16d | [View](https://jobsglitch.com/jobs/6b179d7ee47e65238a727356?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA |  | 16d | [View](https://jobsglitch.com/jobs/6b175c76e47e65238a5ed978?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Austin Sensing Company | Software Test Engineer Intern | Austin, TX |  | 17d | [View](https://jobsglitch.com/jobs/6b264b1bf0c6982f9f1391ed?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Pinterest | Software Engineer Intern, AI Enablement (USA) | San Francisco, CA, US; Seattle, WA, US |  | 17d | [View](https://jobsglitch.com/jobs/6b173789e47e65238a545f60?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Washington, Redmond |  | 17d | [View](https://jobsglitch.com/jobs/6b168279e47e65238a1ba6a5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Dassault Systèmes | INTERNSHIP - CFD QA Software Engineer | Waltham |  | 17d | [View](https://jobsglitch.com/jobs/6b17978ce47e65238a70c3f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
