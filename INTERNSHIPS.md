@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**97 roles at 60 companies.** 28% show the pay the employer published. Last changed 26 Dec 2026, 01:17 UTC.
+**96 roles at 59 companies.** 28% show the pay the employer published. Last changed 26 Dec 2026, 23:44 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -102,7 +102,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Bosch Group | AI Research Intern – Time Series Foundation Models | Sunnyvale, California |  | 44d | [View](https://jobsglitch.com/jobs/6afc0f2c60e7e1f8764b64c4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SAP IT Business Systeme | SAP iXp Intern - AI Scientist | Palo Alto, CA |  | 44d | [View](https://jobsglitch.com/jobs/6b095e5d338217d7eaaf0e8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SAP IT Business Systeme | SAP iXp Intern - Agentic AI Research PhD Associate | Palo Alto, CA |  | 44d | [View](https://jobsglitch.com/jobs/6b095e5d338217d7eaaf0e90?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| NBCUniversal | Software Engineering Internships – Summer 2027 | Universal City, CA |  | 45d | [View](https://jobsglitch.com/jobs/6afa854388b8390c0be99b6d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## How this list is built
 

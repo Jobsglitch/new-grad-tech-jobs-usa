@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**145 roles at 98 companies.** 39% show the pay the employer published. Last changed 26 Dec 2026, 01:17 UTC.
+**145 roles at 98 companies.** 39% show the pay the employer published. Last changed 26 Dec 2026, 23:44 UTC.
 
-[Software engineering (134)](#software-engineering) · [Data, machine learning and AI (11)](#data-machine-learning-and-ai) · [Internships (97)](INTERNSHIPS.md)
+[Software engineering (134)](#software-engineering) · [Data, machine learning and AI (11)](#data-machine-learning-and-ai) · [Internships (96)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
