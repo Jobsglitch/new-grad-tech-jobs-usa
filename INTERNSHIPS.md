@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**112 roles at 69 companies.** 59% show the pay the employer published. Last changed 27 Dec 2026, 13:31 UTC.
+**112 roles at 71 companies.** 60% show the pay the employer published. Last changed 27 Dec 2026, 18:55 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -57,6 +57,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Samsung Research America Internship | 2027 Summer Intern, Software Engineer, Knox Security | 665 Clyde Avenue, Mountain View, CA | $44–$63/hr | 17d | [View](https://jobsglitch.com/jobs/6b1b36af94d0fca45af38e1c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer Intern (TikTok Eng - Privacy and Security) - 2027 Start (PhD) | San Jose, California | $60/hr | 17d | [View](https://jobsglitch.com/jobs/6b1ba34794d0fca45a15151e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | TikTok | Machine Learning Engineer - Intern (TikTok Privacy and Security) - 2027 Start | San Jose, California | $45/hr | 17d | [View](https://jobsglitch.com/jobs/6b1ba34794d0fca45a15151f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| AstraZeneca | Biologics Engineering Intern: Benchmarking AI-Guided Bispecific Antibody Design and Characterization | Gaithersburg, MD, US | $37–$39/hr | 17d | [View](https://jobsglitch.com/jobs/6b1b09a794d0fca45ae75fe6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | iCapital | AI - Summer 2027 Intern | New York | $55/hr | 18d | [View](https://jobsglitch.com/jobs/6b19ee74e47e65238a2fefcc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Summer Intern, Wireless Connectivity &amp; AI Incubation Research | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | $44–$59/hr | 18d | [View](https://jobsglitch.com/jobs/6b1a1657e47e65238a3c9a9e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bayesian Health, Inc. | Data Science Intern | Remote | $30/hr | 18d | [View](https://jobsglitch.com/jobs/6b19f5c1e47e65238a320946?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -83,6 +84,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | AbbVie | 2027 Biologics Analytical R&amp;D Intern - Data Science (AI/ML) Applications | North Chicago, IL |  | 25d | [View](https://jobsglitch.com/jobs/6b105a761445b104dffb5557?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Semiconductor | Intern, AI Storage Systems Engineering | San Jose, California | $28–$68/hr | 25d | [View](https://jobsglitch.com/jobs/6b0f64fecd9baf68ca13e3cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI-Assisted Hardware Design and Security | Washington, Redmond | $5.7k–$11k/mo | 25d | [View](https://jobsglitch.com/jobs/6b0f6652cd9baf68ca145e66?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Teradyne | AI Engineering Intern, Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | $25.5–$47/hr | 25d | [View](https://jobsglitch.com/jobs/6b26762cf0c6982f9f2333ae?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Capcomusa | Data Science &amp; Business Analytics Intern (Summer: 12-Week) | San Francisco, California | $25/hr | 25d | [View](https://jobsglitch.com/jobs/6b141698725b5aba2e610b0a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Summer Intern, AI Algorithm Design for 6G Wireless Communication | 6105 Tennyson Pkwy, Suite 300, Plano TX 75024 | $44–$59/hr | 26d | [View](https://jobsglitch.com/jobs/6b0f8973cd9baf68ca20523e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SharkNinja | Applied AI &amp; Analytics Intern | Needham, MA | $27–$34/hr | 26d | [View](https://jobsglitch.com/jobs/6b0f0aa17f808814229de094?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -97,6 +99,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Apex Technology, Inc. | Software Engineering, Operating Systems Internship (Summer 2027) | Los Angeles | $45/hr | 32d | [View](https://jobsglitch.com/jobs/6b073a5f8ad6e6ea71bfc6b5?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Apex Technology, Inc. | Flight Software Engineering Internship (Summer 2027) | Los Angeles | $45/hr | 32d | [View](https://jobsglitch.com/jobs/6b073a5f8ad6e6ea71bfc6b4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Apex Technology, Inc. | Software Engineer, Test Automation Internship (Summer 2027) | Los Angeles | $45/hr | 33d | [View](https://jobsglitch.com/jobs/6b060bc9e1f561eb4b1cf200?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Aptima Inc. (All Jobs) | Research Engineer Intern, Human-AI Systems (Summer 2027) | WOBURN, MA |  | 33d | [View](https://jobsglitch.com/jobs/6b2145d194d0fca45ad63001?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Illumio | AI-Based Scale &amp; Performance Test Automation Intern | Sunnyvale, California - HQ | $37/hr | 33d | [View](https://jobsglitch.com/jobs/6b06260ae1f561eb4b244bc9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Mira Safety | AI Content Creator Intern (Remote/Hybrid) | Cedar Park, TX · Remote |  | 33d | [View](https://jobsglitch.com/jobs/6b06bf0baf399ddda2d81241?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Samsung Research America Internship | 2027 Spring/Summer PhD Intern, AI Research | 665 Clyde Avenue, Mountain View, CA |  | 34d | [View](https://jobsglitch.com/jobs/6b06591213303eeba98fa7af?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -115,9 +118,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Atalanta | Software Engineer Intern | Washington D.C. | $100k–$150k | 44d | [View](https://jobsglitch.com/jobs/6af702756b99b4e4b3ccff10?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Reliable Robotics Corporation | Flight Software Engineer Intern (Summer 2027) | Mountain View, CA | $128k | 44d | [View](https://jobsglitch.com/jobs/6af79d2f0f1db57d3c5e3b5b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Summer 2027 - Software Engineer Intern | San Diego, CA, US +3 |  | 45d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a1d1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Bosch Group | AI Research Intern – Time Series Foundation Models | Sunnyvale, California | $55–$70/hr | 45d | [View](https://jobsglitch.com/jobs/6afc0f2c60e7e1f8764b64c4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| SharkNinja | Summer 2027: Data Science Intern (May to August) | Needham, Massachusetts |  | 45d | [View](https://jobsglitch.com/jobs/6af719076b99b4e4b3d0c491?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| SAP IT Business Systeme | SAP iXp Intern - AI Scientist | Palo Alto, CA |  | 45d | [View](https://jobsglitch.com/jobs/6b095e5d338217d7eaaf0e8d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## How this list is built
 
