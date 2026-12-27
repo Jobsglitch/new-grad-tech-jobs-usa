@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**147 roles at 107 companies.** 48% show the pay the employer published. Last changed 27 Dec 2026, 18:55 UTC.
+**146 roles at 107 companies.** 48% show the pay the employer published. Last changed 27 Dec 2026, 22:56 UTC.
 
-[Software engineering (132)](#software-engineering) · [Data, machine learning and AI (15)](#data-machine-learning-and-ai) · [Internships (112)](INTERNSHIPS.md)
+[Software engineering (131)](#software-engineering) · [Data, machine learning and AI (15)](#data-machine-learning-and-ai) · [Internships (111)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -72,7 +72,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | The Swift Group | Software Engineer (SWE Level 1 and 2) | Augusta, GA +1 |  | 19d | [View](https://jobsglitch.com/jobs/6b18b5e5e47e65238acb1642?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Peraton | Software Engineering, Associate - Herndon, VA | Herndon, VA, US | $66k–$106k | 19d | [View](https://jobsglitch.com/jobs/6b186c32e47e65238ab5713d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Textron | Software Engineer I | US-Maryland-Hunt Valley |  | 19d | [View](https://jobsglitch.com/jobs/6b17754ee47e65238a665638?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Mayo Career Site US | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN |  | 20d | [View](https://jobsglitch.com/jobs/6b23b75ff0c6982f9f2c2a02?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Mayo Career Site US | Associate Software Engineer - IS Mod - Limited Tenure | Rochester, MN |  | 20d | [View](https://jobsglitch.com/jobs/6b173fdde47e65238a5688c7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Built Technologies | Software Engineer I - Internal Tooling | Nashville, Tennessee | $85k–$115k | 20d | [View](https://jobsglitch.com/jobs/6b177916e47e65238a680c22?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US +1 | $82k–$123k | 20d | [View](https://jobsglitch.com/jobs/6b16485ae47e65238a0a9917?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | OPTICAL ENGINES INC | Software/Firmware Engineer I | Colorado Springs, CO |  | 20d | [View](https://jobsglitch.com/jobs/6b2ea223bd24a8afd485eab3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -143,7 +143,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Cox | Entry Level Software Engineer - Atlanta, GA | Atlanta GA |  | 41d | [View](https://jobsglitch.com/jobs/6b0c4350841904e0473eda7d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AeroVironment | Associate Software Engineer | Moorpark, CA | $72k–$122k | 41d | [View](https://jobsglitch.com/jobs/6b06f082af399ddda2e34b5d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software - New Grad - 6531 | Arlington, VA, US |  | 44d | [View](https://jobsglitch.com/jobs/6b0941ab26fa9ee04b21a37c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Shield | Software Development Engineer - New Graduate | San Diego, CA, US +2 |  | 45d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a251?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## Data, machine learning and AI
 

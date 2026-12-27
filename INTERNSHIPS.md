@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**112 roles at 71 companies.** 60% show the pay the employer published. Last changed 27 Dec 2026, 18:55 UTC.
+**111 roles at 70 companies.** 60% show the pay the employer published. Last changed 27 Dec 2026, 22:56 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -117,7 +117,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Elucid | Machine Learning PhD Intern: Spring 2027 | Boston, MA | $60–$65/hr | 41d | [View](https://jobsglitch.com/jobs/6afae3c04a5901cba78c5a3b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Atalanta | Software Engineer Intern | Washington D.C. | $100k–$150k | 44d | [View](https://jobsglitch.com/jobs/6af702756b99b4e4b3ccff10?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Reliable Robotics Corporation | Flight Software Engineer Intern (Summer 2027) | Mountain View, CA | $128k | 44d | [View](https://jobsglitch.com/jobs/6af79d2f0f1db57d3c5e3b5b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Shield | Summer 2027 - Software Engineer Intern | San Diego, CA, US +3 |  | 45d | [View](https://jobsglitch.com/jobs/6b0941aa26fa9ee04b21a1d1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## How this list is built
 
