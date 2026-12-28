@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**111 roles at 70 companies.** 60% show the pay the employer published. Last changed 28 Dec 2026, 02:54 UTC.
+**112 roles at 71 companies.** 60% show the pay the employer published. Last changed 28 Dec 2026, 11:45 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -12,6 +12,7 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Realm Labs | Machine Learning Research Intern (Spring/Summer 2027) | Sunnyvale, CA +1 |  | 5d | [View](https://jobsglitch.com/jobs/6b2cb632bd24a8afd4ecba94?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | 5d | [View](https://jobsglitch.com/jobs/6b2c44fcbd24a8afd4c75147?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Plymouth Rock Assurance Corporation | Data Science Intern | Boston, MA | $30–$35/hr | 5d | [View](https://jobsglitch.com/jobs/6b2cc7a6bd24a8afd4f28938?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| SPS Commerce | Software Engineer Intern | US MN Minneapolis Office |  | 5d | [View](https://jobsglitch.com/jobs/6b31e444bd24a8afd4792060?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Northwell | Software Engineer Intern, Urology | Lake Success, Nassau |  | 6d | [View](https://jobsglitch.com/jobs/6b2aefbbb921867823e3b6b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $70/hr | 6d | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | 6d | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

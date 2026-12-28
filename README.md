@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**147 roles at 108 companies.** 48% show the pay the employer published. Last changed 28 Dec 2026, 02:54 UTC.
+**145 roles at 107 companies.** 49% show the pay the employer published. Last changed 28 Dec 2026, 11:45 UTC.
 
-[Software engineering (132)](#software-engineering) · [Data, machine learning and AI (15)](#data-machine-learning-and-ai) · [Internships (111)](INTERNSHIPS.md)
+[Software engineering (131)](#software-engineering) · [Data, machine learning and AI (14)](#data-machine-learning-and-ai) · [Internships (112)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -143,7 +143,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Peraton | Entry-level Software Engineer - TS/SCI w Poly | Fort Meade, MD, US |  | 42d | [View](https://jobsglitch.com/jobs/6afcb94db0fb8f268f693f2d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cox | Entry Level Software Engineer - Atlanta, GA | Atlanta GA |  | 42d | [View](https://jobsglitch.com/jobs/6b0c4350841904e0473eda7d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AeroVironment | Associate Software Engineer | Moorpark, CA | $72k–$122k | 42d | [View](https://jobsglitch.com/jobs/6b06f082af399ddda2e34b5d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Shield | Engineer I, Software - New Grad - 6531 | Arlington, VA, US |  | 45d | [View](https://jobsglitch.com/jobs/6b0941ab26fa9ee04b21a37c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## Data, machine learning and AI
 
@@ -151,7 +150,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 |---|---|---|---|---|---|
 | City of New York | Data Scientist | New York City, NY |  | 3d | [View](https://jobsglitch.com/jobs/6b2e5405bd24a8afd46dc804?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Sunnyvale, California +4 | $129k | 4d | [View](https://jobsglitch.com/jobs/6b2d82c8bd24a8afd42dd9c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| AbbVie | Data Scientist (Computer Vision &amp; Machine Learning) | Irvine, CA |  | 7d | [View](https://jobsglitch.com/jobs/6b29b023f0c6982f9f2f50b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Sumitomo Mitsui Banking Corporation | Quantitative Developer - Systematic Trading, Rates, Associate | New York, NY, US | $109k–$180k | 7d | [View](https://jobsglitch.com/jobs/6b2a344cf0c6982f9f58968a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Evio | Associate AI Software Engineer | Remote | $85k–$100k | 11d | [View](https://jobsglitch.com/jobs/6b2443e6f0c6982f9f6008db?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Roblox | \[2027\] Machine Learning Engineer, Early Career | San Mateo, CA | $153k | 13d | [View](https://jobsglitch.com/jobs/6b21dab8acd266347279cc93?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
