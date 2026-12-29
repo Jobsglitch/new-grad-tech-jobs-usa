@@ -2,14 +2,16 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**123 roles at 81 companies.** 59% show the pay the employer published. Last changed 29 Dec 2026, 13:38 UTC.
+**120 roles at 79 companies.** 62% show the pay the employer published. Last changed 29 Dec 2026, 21:17 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Woven by Toyota | Software Engineer, Embedded (Internship) | Ann Arbor, MI +1 | $30–$55/hr | today | [View](https://jobsglitch.com/jobs/6b33eab6bd24a8afd452cb4c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Woven by Toyota | Software Engineer, Tooling (Internship) | Ann Arbor, MI |  | today | [View](https://jobsglitch.com/jobs/6b33d1b0bd24a8afd4475443?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH · Remote | $23/hr | 1d | [View](https://jobsglitch.com/jobs/6b32f2febd24a8afd4e97fe7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | LLNL | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | $6.7k–$7.7k/mo | 1d | [View](https://jobsglitch.com/jobs/6b32f591bd24a8afd4ea6f03?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Institute of Foundation Models | AI Research Intern - Product | Sunnyvale, CA | $100k–$140k | 1d | [View](https://jobsglitch.com/jobs/6b3310c8bd24a8afd4f5c702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL |  | 1d | [View](https://jobsglitch.com/jobs/6b32faf6bd24a8afd4ec8b8b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | $27–$34/hr | 1d | [View](https://jobsglitch.com/jobs/6b32faf6bd24a8afd4ec8b8b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cologix | Summer Internship: Business Intelligence &amp; Data Analytics | Denver, CO +2 · Remote | $23/hr | 1d | [View](https://jobsglitch.com/jobs/6b32f2febd24a8afd4e97ff2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Our National Conversation | Software Development Intern | Los Angeles, CA · Remote |  | 1d | [View](https://jobsglitch.com/jobs/6b32d1ccbd24a8afd4dc4816?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - AI Frameworks | Washington, Redmond | $6.8k–$13k/mo | 1d | [View](https://jobsglitch.com/jobs/6b32acafbd24a8afd4cc8d1b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -18,7 +20,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Weave | Data Engineer Intern | Weave - Headquarters (Lehi, UT) |  | 6d | [View](https://jobsglitch.com/jobs/6b2c44fcbd24a8afd4c75147?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Plymouth Rock Assurance Corporation | Data Science Intern | Boston, MA | $30–$35/hr | 6d | [View](https://jobsglitch.com/jobs/6b2cc7a6bd24a8afd4f28938?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | $26/hr | 6d | [View](https://jobsglitch.com/jobs/6b31e444bd24a8afd4792060?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Northwell | Software Engineer Intern, Urology | Lake Success, Nassau |  | 7d | [View](https://jobsglitch.com/jobs/6b2aefbbb921867823e3b6b1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $70/hr | 7d | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | 7d | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | $36–$70/hr | 7d | [View](https://jobsglitch.com/jobs/6b2a967ac79b1b1315e149f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -41,10 +42,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | GM Financial United States | Intern - Software Development Engineer | Irving, TX |  | 11d | [View](https://jobsglitch.com/jobs/6b2572d3f0c6982f9fcac170?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Element Biosciences | AI Intern | San Diego - Headquarters | $25–$40/hr | 11d | [View](https://jobsglitch.com/jobs/6b253c94f0c6982f9fb80f4a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | CUBRC INC | Software Engineer Intern | Buffalo, NY |  | 11d | [View](https://jobsglitch.com/jobs/6b2bdabcbd24a8afd4a2f323?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering Intern: Web Platform | Milpitas, CA |  | 11d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc429?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering Intern | Milpitas, CA |  | 11d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc425?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering: eCommerce Platform Intern | Milpitas, CA |  | 11d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc41f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Copart | Software Engineer Intern | Dallas, TX - Headquarters |  | 11d | [View](https://jobsglitch.com/jobs/6b3194fbbd24a8afd45da244?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Investure | Software Engineer Intern Summer 2027 | Charlottesville, Virginia |  | 11d | [View](https://jobsglitch.com/jobs/6b259099f0c6982f9fd54edc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | $20–$45/hr | 12d | [View](https://jobsglitch.com/jobs/6b24220cf0c6982f9f535470?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Data Science PhD Intern | Remote |  | 13d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
