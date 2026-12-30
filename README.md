@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**159 roles at 120 companies.** 56% show the pay the employer published. Last changed 30 Dec 2026, 17:43 UTC.
+**159 roles at 119 companies.** 56% show the pay the employer published. Last changed 30 Dec 2026, 23:42 UTC.
 
-[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (26)](#data-machine-learning-and-ai) · [Internships (124)](INTERNSHIPS.md)
+[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (26)](#data-machine-learning-and-ai) · [Internships (123)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,6 +12,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| VAST Data | Top Graduate Software Engineer - V-Force - New York | New York |  | today | [View](https://jobsglitch.com/jobs/6b3543a1d5776dbc6e0ac0af?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | VivSoft Technologies | Junior Salesforce Developer | Herndon, VA · Remote | $90k–$110k | 1d | [View](https://jobsglitch.com/jobs/6b3439d4bd24a8afd475e202?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SpaceX | Embedded Software Engineer, Wireless (Starlink) | Palo Alto, CA | $125k–$145k | 2d | [View](https://jobsglitch.com/jobs/6b32d3adbd24a8afd4dd1ed4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Meow | Software Engineer | New York City |  | 2d | [View](https://jobsglitch.com/jobs/6b327c43bd24a8afd4b70ac3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -60,7 +61,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | L3HHCM20 | Associate, Software Engineer | Salt Lake City, UT, US |  | 15d | [View](https://jobsglitch.com/jobs/6b2f0598bd24a8afd4a0e7a4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | MANTECH | Associate Software Engineer | MD-Fort Meade | $77k–$128k | 15d | [View](https://jobsglitch.com/jobs/6b2e958dbd24a8afd48244f9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Tandem Diabetes | Embedded Software Engineer I | California - High Bluff | $40.38–$50.53/hr | 15d | [View](https://jobsglitch.com/jobs/6b226de496a0c6562680bec3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Coats | Embedded Software Engineer I | LaVergne, TN |  | 16d | [View](https://jobsglitch.com/jobs/6b209f0f94d0fca45aa256cb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | SpaceX | New Graduate Software Engineer (Starshield) | Hawthorne, CA |  | 19d | [View](https://jobsglitch.com/jobs/6b1c9f5494d0fca45a662f08?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | World View | Software Engineer I (Entry Level) | Tucson, AZ | $75k–$90k | 19d | [View](https://jobsglitch.com/jobs/6b1c723794d0fca45a5a69ff?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Fortive | Associate Software Engineer | Austin, TX, US +3 |  | 19d | [View](https://jobsglitch.com/jobs/6b1c982b94d0fca45a64199a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |

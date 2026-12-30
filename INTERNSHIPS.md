@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**124 roles at 80 companies.** 60% show the pay the employer published. Last changed 30 Dec 2026, 17:43 UTC.
+**123 roles at 80 companies.** 59% show the pay the employer published. Last changed 30 Dec 2026, 23:42 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -25,7 +25,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | SPS Commerce | Software Engineer Intern | US MN Minneapolis Office | $26/hr | 7d | [View](https://jobsglitch.com/jobs/6b31e444bd24a8afd4792060?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Waymo | 2027 Summer Intern, MS/PhD, Machine Learning Intern | Mountain View, California | $70/hr | 8d | [View](https://jobsglitch.com/jobs/6b2ae91ab921867823e1c4b6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Intuitive | Computer Vision Software Engineering Intern | Sunnyvale, CA |  | 8d | [View](https://jobsglitch.com/jobs/6b2aa59ac79b1b1315e6151b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Bosch Group | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | $36–$70/hr | 8d | [View](https://jobsglitch.com/jobs/6b2a967ac79b1b1315e149f4?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Bosch Group | AI/ML: Foundation Models - Intern | Sunnyvale, CA | $27–$43/hr | 8d | [View](https://jobsglitch.com/jobs/6b29c178f0c6982f9f34c5a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | BEUMER Group | AI Development Intern | Somerset, New Jersey | $25/hr | 9d | [View](https://jobsglitch.com/jobs/6b299c3ff0c6982f9f29576e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Element Biosciences | Software Development Intern | San Diego - Headquarters | $25–$40/hr | 9d | [View](https://jobsglitch.com/jobs/6b298744f0c6982f9f22ef7b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
