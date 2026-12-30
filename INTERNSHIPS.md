@@ -2,12 +2,13 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**119 roles at 78 companies.** 62% show the pay the employer published. Last changed 30 Dec 2026, 01:58 UTC.
+**119 roles at 78 companies.** 62% show the pay the employer published. Last changed 30 Dec 2026, 09:28 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
 | Woven by Toyota | Software Engineer, Embedded (Internship) | Ann Arbor, MI +1 | $30–$55/hr | 1d | [View](https://jobsglitch.com/jobs/6b33eab6bd24a8afd452cb4c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Software Engineer, Tooling (Internship) | Ann Arbor, MI |  | 1d | [View](https://jobsglitch.com/jobs/6b33d1b0bd24a8afd4475443?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Copart | Software Engineering Intern | Dallas, TX - Headquarters |  | 1d | [View](https://jobsglitch.com/jobs/6b34c63abd24a8afd4b46991?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH · Remote | $23/hr | 2d | [View](https://jobsglitch.com/jobs/6b32f2febd24a8afd4e97fe7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | LLNL | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | $6.7k–$7.7k/mo | 2d | [View](https://jobsglitch.com/jobs/6b32f591bd24a8afd4ea6f03?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Institute of Foundation Models | AI Research Intern - Product | Sunnyvale, CA | $100k–$140k | 2d | [View](https://jobsglitch.com/jobs/6b3310c8bd24a8afd4f5c702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -30,7 +31,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Miller Industries LLC. | Internship - Software Development - 2027 | Fenton, MI |  | 9d | [View](https://jobsglitch.com/jobs/6b29e007f0c6982f9f3e030d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Microsoft | Research Intern - MSR AI Interaction and Learning | California, Mountain View +1 | $6.8k–$13k/mo | 9d | [View](https://jobsglitch.com/jobs/6b297baff0c6982f9f1f429c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Centerfield | Software Engineer Intern (6-Month) | Los Angeles, California | $30/hr | 9d | [View](https://jobsglitch.com/jobs/6b29f272f0c6982f9f438295?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Copart | Software Engineering Intern | Dallas, TX - Headquarters |  | 9d | [View](https://jobsglitch.com/jobs/6b3194fbbd24a8afd45da230?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Macomtech | Linear Photonics Software Engineering Intern | Hamilton Township, NJ, US |  | 9d | [View](https://jobsglitch.com/jobs/6b2a30a1f0c6982f9f57799e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Toyota Industries | Software Project Engineer Intern (Summer 2027) | Louisville, KY |  | 10d | [View](https://jobsglitch.com/jobs/6b285cd6f0c6982f9fc44884?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | AbbVie | 2027 Business Technology Solutions Intern - Data &amp; Software Engineering (Undergraduate) | North Chicago, IL |  | 10d | [View](https://jobsglitch.com/jobs/6b284ae0f0c6982f9fbea18b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
