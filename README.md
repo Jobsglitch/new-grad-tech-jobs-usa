@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**160 roles at 120 companies.** 57% show the pay the employer published. Last changed 30 Dec 2026, 09:28 UTC.
+**159 roles at 120 companies.** 56% show the pay the employer published. Last changed 30 Dec 2026, 17:43 UTC.
 
-[Software engineering (135)](#software-engineering) · [Data, machine learning and AI (25)](#data-machine-learning-and-ai) · [Internships (119)](INTERNSHIPS.md)
+[Software engineering (133)](#software-engineering) · [Data, machine learning and AI (26)](#data-machine-learning-and-ai) · [Internships (124)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -32,8 +32,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | CyberMedia Technologies | Junior Software Developer/Cobol Developer | Cleveland, Ohio |  | 9d | [View](https://jobsglitch.com/jobs/6b29a9adf0c6982f9f2d668c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Nutrafol | Email Developer, Associate | Remote | $70k–$80k | 9d | [View](https://jobsglitch.com/jobs/6b29f2fbf0c6982f9f43a81f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Aptima Inc. (All Jobs) | Associate Software Engineer | USA | $95k–$110k | 9d | [View](https://jobsglitch.com/jobs/6b299019f0c6982f9f25993d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Goldman Sachs | Engineering - Cloud Solutions - Cloud Migration Engineer - Software Engineer - Associate - Seattle | Seattle, WA | $110k–$165k | 9d | [View](https://jobsglitch.com/jobs/6b2992bcf0c6982f9f26800d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Goldman Sachs | Engineering - Cloud Refstack - Software Engineer - Associate - Seattle | Seattle, WA | $110k–$165k | 9d | [View](https://jobsglitch.com/jobs/6b2992bcf0c6982f9f26800e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Security Engineer I, CLS Application Security | Irvine, California | $136k–$184k | 9d | [View](https://jobsglitch.com/jobs/6b29a507f0c6982f9f2bf611?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | JT4, LLC | Programmer I | Edwards AFB, CA | $75k–$95k | 10d | [View](https://jobsglitch.com/jobs/6b28505af0c6982f9fc04e32?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch | Software Engineer I, Product Engineering - Discovery &amp; Recommendations | San Francisco, CA |  | 12d | [View](https://jobsglitch.com/jobs/6b25edf3f0c6982f9ff385ae?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -152,6 +150,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| City of New York | Data Analyst | East Elmhurst, NY |  | today | [View](https://jobsglitch.com/jobs/6b34f2fbbd24a8afd4ca3bb9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Google | Data Engineer, Users and Products Engineering | Boulder, CO | $106k–$150k | 1d | [View](https://jobsglitch.com/jobs/6b337723bd24a8afd41e28fd?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, Tennessee +2 | $96k–$160k | 1d | [View](https://jobsglitch.com/jobs/6b335402bd24a8afd40ff8d1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Sunnyvale, California +4 | $129k | 6d | [View](https://jobsglitch.com/jobs/6b2d82c8bd24a8afd42dd9c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
