@@ -2,10 +2,15 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**122 roles at 79 companies.** 59% show the pay the employer published. Last changed 31 Dec 2026, 06:40 UTC.
+**122 roles at 80 companies.** 61% show the pay the employer published. Last changed 31 Dec 2026, 15:24 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| NODA AI | 2027 Summer Internship - NODA AI | Washington, D.C. | $28–$34/hr | today | [View](https://jobsglitch.com/jobs/6b3616ebd5776dbc6e26f3b3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | $12k–$14k/mo | today | [View](https://jobsglitch.com/jobs/6b361f61d5776dbc6e30a2d3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Woven by Toyota | Software Engineer, Full Stack (Internship) | Ann Arbor, MI |  | 1d | [View](https://jobsglitch.com/jobs/6b361372d5776dbc6e220b2e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Astera Labs Early Career - North America 2027 | MRP Data Analyst Intern | San Jose, CA | $35–$55/hr | 1d | [View](https://jobsglitch.com/jobs/6b3617f8d5776dbc6e281a40?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| LLNL | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | $6.7k–$7.7k/mo | 1d | [View](https://jobsglitch.com/jobs/6b3616eed5776dbc6e26f7cc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | DC Water | 815012-016:Summer Intern, Pumping Data Analytics | Washington, DC |  | 1d | [View](https://jobsglitch.com/jobs/6b34f8d5bd24a8afd4cd4358?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | DC Water | 204000-096:Summer Intern, Facilities Asset Data Analytics | Washington, DC |  | 1d | [View](https://jobsglitch.com/jobs/6b34f8d5bd24a8afd4cd434b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Software Engineer, Embedded (Internship) | Ann Arbor, MI +1 | $30–$55/hr | 2d | [View](https://jobsglitch.com/jobs/6b33eab6bd24a8afd452cb4c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -13,7 +18,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Teradyne | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | $25.5–$47/hr | 2d | [View](https://jobsglitch.com/jobs/6b35039bbd24a8afd4d2dbc6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters |  | 2d | [View](https://jobsglitch.com/jobs/6b34c63abd24a8afd4b46991?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH · Remote | $23/hr | 3d | [View](https://jobsglitch.com/jobs/6b32f2febd24a8afd4e97fe7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| LLNL | Machine Learning Materials Scientist - Academic Graduate Appointee | Livermore, CA | $6.7k–$7.7k/mo | 3d | [View](https://jobsglitch.com/jobs/6b32f591bd24a8afd4ea6f03?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Institute of Foundation Models | AI Research Intern - Product | Sunnyvale, CA | $100k–$140k | 3d | [View](https://jobsglitch.com/jobs/6b3310c8bd24a8afd4f5c702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Codal | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL | $27–$34/hr | 3d | [View](https://jobsglitch.com/jobs/6b32faf6bd24a8afd4ec8b8b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Our National Conversation | Software Development Intern | Los Angeles, CA · Remote |  | 3d | [View](https://jobsglitch.com/jobs/6b32d1ccbd24a8afd4dc4816?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -43,9 +47,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | GM Financial United States | Intern - Software Development Engineer | Irving, TX |  | 13d | [View](https://jobsglitch.com/jobs/6b2572d3f0c6982f9fcac170?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Element Biosciences | AI Intern | San Diego - Headquarters | $25–$40/hr | 13d | [View](https://jobsglitch.com/jobs/6b253c94f0c6982f9fb80f4a?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | CUBRC INC | Software Engineer Intern | Buffalo, NY |  | 13d | [View](https://jobsglitch.com/jobs/6b2bdabcbd24a8afd4a2f323?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering Intern: Web Platform | Milpitas, CA |  | 13d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc429?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering Intern | Milpitas, CA |  | 13d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc425?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| CORSAIR | Software Engineering: eCommerce Platform Intern | Milpitas, CA |  | 13d | [View](https://jobsglitch.com/jobs/6b2526c3f0c6982f9fafc41f?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Investure | Software Engineer Intern Summer 2027 | Charlottesville, Virginia |  | 13d | [View](https://jobsglitch.com/jobs/6b259099f0c6982f9fd54edc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Honeywell | Full Stack Software Engineer Co-op - Masters (Atlanta, GA) | Atlanta, GA | $20–$45/hr | 14d | [View](https://jobsglitch.com/jobs/6b24220cf0c6982f9f535470?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Instacart | Data Science PhD Intern | Remote |  | 15d | [View](https://jobsglitch.com/jobs/6b233090f0c6982f9ffab68e?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -127,7 +128,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | Exowatt | Robotics &amp; Physical AI Spring Intern (Miami) | Miami, FL |  | 44d | [View](https://jobsglitch.com/jobs/6afd5612b0fb8f268f926741?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Southern Mississippi Trading, LLC. | AI &amp; Business Analytics Intern | Waynesboro, MS |  | 44d | [View](https://jobsglitch.com/jobs/6afbda3160e7e1f8763e205c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | METECS | Summer Software Internship | Houston, TX |  | 45d | [View](https://jobsglitch.com/jobs/6afb3f2b60e7e1f876271903?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Elucid | Machine Learning PhD Intern: Spring 2027 | Boston, MA | $60–$65/hr | 45d | [View](https://jobsglitch.com/jobs/6afae3c04a5901cba78c5a3b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## How this list is built
 
