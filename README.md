@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**151 roles at 118 companies.** 54% show the pay the employer published. Last changed 1 Jan 2027, 11:18 UTC.
+**151 roles at 118 companies.** 53% show the pay the employer published. Last changed 1 Jan 2027, 19:57 UTC.
 
-[Software engineering (128)](#software-engineering) · [Data, machine learning and AI (23)](#data-machine-learning-and-ai) · [Internships (119)](INTERNSHIPS.md)
+[Software engineering (127)](#software-engineering) · [Data, machine learning and AI (24)](#data-machine-learning-and-ai) · [Internships (117)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,8 +12,9 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Nebo | Entry-Level Full Stack Engineer (or Externship) | Atlanta, GA |  | today | [View](https://jobsglitch.com/jobs/6b375b8ad5776dbc6ec3fbe8?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Belay Technologies | Junior Software Engineer | Fort Meade, MD | $70k–$190k | 1d | [View](https://jobsglitch.com/jobs/6b372151d5776dbc6eaa49bb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Beringstraits | Junior Software Engineer | Dayton, OH | $55k–$60k | 2d | [View](https://jobsglitch.com/jobs/6b3698e6d5776dbc6e7313a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Beringstraits | Junior Software Engineer | Dayton, OH · Remote | $55k–$60k | 2d | [View](https://jobsglitch.com/jobs/6b3698e6d5776dbc6e7313a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | VAST Data | Top Graduate Software Engineer - V-Force - New York | New York |  | 2d | [View](https://jobsglitch.com/jobs/6b3543a1d5776dbc6e0ac0af?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Eeho | Software Developer | Austin, TX · Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b352bc7bd24a8afd4e681c3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cpsemo | Job Developer - SEMO RISE | Cape Girardeau, Missouri |  | 2d | [View](https://jobsglitch.com/jobs/6b368804d5776dbc6e6a4221?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -100,7 +101,6 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | NVIDIA | Developer Technology Engineer, Compute Compression and Data Processing – New College Grad 2027 | US, CA, Santa Clara | $120k–$247k | 29d | [View](https://jobsglitch.com/jobs/6b1257d48a6687c231a55419?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NVIDIA | C++ Software Engineer, Chip Design Tools - New College Grad 2027 | US, CA, Santa Clara | $109k–$214k | 29d | [View](https://jobsglitch.com/jobs/6b1203130cd1cf477ed48420?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Gelber Group | Associate Software Engineer / Software Engineer - Trading Applications Team | Chicago, IL | $100k–$150k | 30d | [View](https://jobsglitch.com/jobs/6b10dd3a10738c209013a987?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| L3HHCM20 | Associate, Software Engineering | Melbourne, FL, US |  | 30d | [View](https://jobsglitch.com/jobs/6b1019f01445b104dfe44311?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NIKE | Software Engineer I | Beaverton, Oregon · Remote |  | 30d | [View](https://jobsglitch.com/jobs/6b125eff8a6687c231a8197d?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Fiserv | Software Development Engineering - Advisor I | Sunnyvale, California | $140k–$210k | 30d | [View](https://jobsglitch.com/jobs/6b10b98510738c209007f1ac?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NVIDIA | Backend Compiler Engineer - New College Grad 2026 | US, CA, Santa Clara | $109k–$214k | 30d | [View](https://jobsglitch.com/jobs/6b108edabbdea8a71e7efdcc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -139,12 +139,12 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Kira | Software Engineer (Entry Level) | New York or San Francisco | $115k–$140k | 44d | [View](https://jobsglitch.com/jobs/6afe791d8c7862e217631d88?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Goldman Sachs | The Core Engineering, Associate, Software Engineering, SLC | Salt Lake City, UT |  | 44d | [View](https://jobsglitch.com/jobs/6afe8e458c7862e21767728b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | NBCUniversal | Associate SDET (Software Development Engineer in Test) | New York, NEW YORK · Remote | $90k–$105k | 45d | [View](https://jobsglitch.com/jobs/6afd4b02b0fb8f268f8d8c37?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Edel | Early Careers: Software Developer Engineer | Sunnyvale, CA | $92k–$140k | 45d | [View](https://jobsglitch.com/jobs/6afcbe5db0fb8f268f6a9804?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 
 ## Data, machine learning and AI
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| City of New York | Exemptions Data Analyst | New York City, NY |  | today | [View](https://jobsglitch.com/jobs/6b37a8ddd5776dbc6ef26fd1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Data Engineer I, Workplace Health and Safety (WHS) | Nashville, Tennessee +2 | $96k–$160k | 3d | [View](https://jobsglitch.com/jobs/6b335402bd24a8afd40ff8d1?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Amazon.com Services LLC | Software Development Engineer, Machine Learning/Automated Reasoning, Early Career - 2027 (US) | Sunnyvale, California +4 | $129k | 8d | [View](https://jobsglitch.com/jobs/6b2d82c8bd24a8afd42dd9c2?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Databricks | AI FDE (Forward Deployed Engineer), Master’s/PhD New Grad (2027) | New York City, New York +1 |  | 9d | [View](https://jobsglitch.com/jobs/6b2c2865bd24a8afd4bdbf63?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
