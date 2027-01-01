@@ -2,9 +2,9 @@
 
 Software, data and AI jobs for new graduates and early-career engineers in the United States. Every job is read from the employer's own hiring system (Greenhouse, Lever, Workday, Ashby and others), and the list is rebuilt every hour. When an employer closes a job, it leaves the list at the next update.
 
-**149 roles at 116 companies.** 54% show the pay the employer published. Last changed 1 Jan 2027, 02:49 UTC.
+**151 roles at 118 companies.** 54% show the pay the employer published. Last changed 1 Jan 2027, 11:18 UTC.
 
-[Software engineering (126)](#software-engineering) · [Data, machine learning and AI (23)](#data-machine-learning-and-ai) · [Internships (120)](INTERNSHIPS.md)
+[Software engineering (128)](#software-engineering) · [Data, machine learning and AI (23)](#data-machine-learning-and-ai) · [Internships (119)](INTERNSHIPS.md)
 
 Newest jobs are at the top. Posted is the employer's own posting date. Pay appears only when the employer published it. Each link opens the job on JobsGlitch, which links to the employer's application.
 
@@ -12,6 +12,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
+| Belay Technologies | Junior Software Engineer | Fort Meade, MD | $70k–$190k | 1d | [View](https://jobsglitch.com/jobs/6b372151d5776dbc6eaa49bb?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Beringstraits | Junior Software Engineer | Dayton, OH | $55k–$60k | 2d | [View](https://jobsglitch.com/jobs/6b3698e6d5776dbc6e7313a6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | VAST Data | Top Graduate Software Engineer - V-Force - New York | New York |  | 2d | [View](https://jobsglitch.com/jobs/6b3543a1d5776dbc6e0ac0af?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Eeho | Software Developer | Austin, TX · Remote |  | 2d | [View](https://jobsglitch.com/jobs/6b352bc7bd24a8afd4e681c3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
@@ -87,6 +88,7 @@ Newest jobs are at the top. Posted is the employer's own posting date. Pay appea
 | Built Technologies | Software Engineer I - Internal Tooling | Nashville, Tennessee | $85k–$115k | 25d | [View](https://jobsglitch.com/jobs/6b177916e47e65238a680c22?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Shield | Engineer I, Software Integration - New Grad - 6214 | Arlington, VA, US +1 | $82k–$123k | 25d | [View](https://jobsglitch.com/jobs/6b16485ae47e65238a0a9917?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | OPTICAL ENGINES INC | Software/Firmware Engineer I | Colorado Springs, CO |  | 25d | [View](https://jobsglitch.com/jobs/6b2ea223bd24a8afd485eab3?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
+| Textron | 2027 Software Engineer I (Electronic Systems) - Hunt Valley, MD | US-Maryland-Hunt Valley |  | 27d | [View](https://jobsglitch.com/jobs/6b13732bb55cab6e801db5df?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Affirm | Software Engineer I, Backend | Remote US |  | 28d | [View](https://jobsglitch.com/jobs/6b131b2d58a48a42197aeacc?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Twitch | Software Engineer I, Ads | San Francisco, CA |  | 28d | [View](https://jobsglitch.com/jobs/6b134fc7b55cab6e8012cfd9?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | DTCC | Software Development Engineering in Test Associate | Dallas, TX +1 |  | 28d | [View](https://jobsglitch.com/jobs/6b13185558a48a421979cdf8?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
