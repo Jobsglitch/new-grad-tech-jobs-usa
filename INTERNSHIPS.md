@@ -2,7 +2,7 @@
 
 Internships and co-ops read from employers' own hiring systems and rebuilt every hour. Closed internships leave the list at the next update. New grad and entry-level jobs are in the [main list](README.md).
 
-**116 roles at 78 companies.** 62% show the pay the employer published. Last changed 2 Jan 2027, 01:15 UTC.
+**115 roles at 78 companies.** 62% show the pay the employer published. Last changed 2 Jan 2027, 15:26 UTC.
 
 | Company | Role | Location | Pay | Posted | Link |
 |---|---|---|---|---|---|
@@ -17,7 +17,6 @@ Internships and co-ops read from employers' own hiring systems and rebuilt every
 | L3HHCM20 | Software Engineering Intern | Lynchburg, VA, US | $24.5–$46.5/hr | 3d | [View](https://jobsglitch.com/jobs/6b3789ced5776dbc6ee17a8b?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Software Engineer, Embedded (Internship) | Ann Arbor, MI +1 | $30–$55/hr | 4d | [View](https://jobsglitch.com/jobs/6b33eab6bd24a8afd452cb4c?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Woven by Toyota | Software Engineer, Tooling (Internship) | Ann Arbor, MI |  | 4d | [View](https://jobsglitch.com/jobs/6b33d1b0bd24a8afd4475443?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
-| Teradyne | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) | North Reading, MA, US | $25.5–$47/hr | 4d | [View](https://jobsglitch.com/jobs/6b35039bbd24a8afd4d2dbc6?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Copart | Software Engineering Intern | Dallas, TX - Headquarters |  | 4d | [View](https://jobsglitch.com/jobs/6b34c63abd24a8afd4b46991?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Cologix | Data Center AI and Software Development Intern | Columbus, OH · Remote | $23/hr | 5d | [View](https://jobsglitch.com/jobs/6b32f2febd24a8afd4e97fe7?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
 | Institute of Foundation Models | AI Research Intern - Product | Sunnyvale, CA | $100k–$140k | 5d | [View](https://jobsglitch.com/jobs/6b3310c8bd24a8afd4f5c702?utm_source=github&utm_medium=list&utm_campaign=new-grad-tech-jobs-usa) |
